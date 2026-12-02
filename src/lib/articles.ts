@@ -1,9 +1,10 @@
 import { Article } from './types';
 import articlesData from '@/data/articles.json';
-import { getDbArticles } from './db';
+import { readStoredArticles } from './article-storage';
+import { archivedMedia } from './archived-media';
 
-export function getAllArticles(): Article[] {
-  const dbArticles = getDbArticles();
+export async function getAllArticles(): Promise<Article[]> {
+  const dbArticles = await readStoredArticles();
   const baseArticles = articlesData as Article[];
   const seenSlugs = new Set<string>();
   const combined: Article[] = [];
@@ -22,21 +23,22 @@ export function getAllArticles(): Article[] {
     }
   }
 
-  return combined.sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime());
+  return combined.sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime())
+    .map(article => ({ ...article, coverImage: archivedMedia(article.coverImage), author: { ...article.author, avatar: archivedMedia(article.author.avatar) } }));
 }
 
-export function getFeaturedArticles(): Article[] {
-  const all = getAllArticles();
+export async function getFeaturedArticles(): Promise<Article[]> {
+  const all = await getAllArticles();
   return all.filter(a => a.featured);
 }
 
-export function getArticleBySlug(slug: string): Article | undefined {
-  const all = getAllArticles();
+export async function getArticleBySlug(slug: string): Promise<Article | undefined> {
+  const all = await getAllArticles();
   return all.find(a => a.slug === slug);
 }
 
-export function getRelatedArticles(currentSlug: string, category: string, limit = 2): Article[] {
-  const all = getAllArticles();
+export async function getRelatedArticles(currentSlug: string, category: string, limit = 2): Promise<Article[]> {
+  const all = await getAllArticles();
   return all
     .filter(a => a.slug !== currentSlug)
     .sort((a, b) => (a.category === category ? -1 : 1))

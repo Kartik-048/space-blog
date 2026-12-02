@@ -1,4 +1,10 @@
 import { ApodData } from './types';
+import savedApods from '../../database/apod_archive.json';
+import { archivedMedia } from './archived-media';
+
+function withArchivedMedia(item: ApodData): ApodData {
+  return item.media_type === 'image' ? { ...item, url: archivedMedia(item.url), hdurl: archivedMedia(item.hdurl || item.url) } : item;
+}
 
 const FALLBACK_APOD: ApodData = {
   title: 'NGC 1365: Majestic Island Universe in the Fornax Cluster',
@@ -15,9 +21,11 @@ let cachedApod: { data: ApodData; timestamp: number } | null = null;
 const CACHE_DURATION_MS = 1000 * 60 * 60 * 2; // 2 hours
 
 export async function getApod(date?: string): Promise<ApodData> {
+  const saved = (savedApods as ApodData[]).find(item => item.date === (date || new Date().toISOString().slice(0, 10)));
+  if (saved) return withArchivedMedia(saved);
   const now = Date.now();
   if (!date && cachedApod && now - cachedApod.timestamp < CACHE_DURATION_MS) {
-    return cachedApod.data;
+    return withArchivedMedia(cachedApod.data);
   }
 
   const apiKey = process.env.NASA_API_KEY || 'DEMO_KEY';
@@ -27,6 +35,7 @@ export async function getApod(date?: string): Promise<ApodData> {
 
   try {
     const res = await fetch(url, {
+      signal: AbortSignal.timeout(15000),
       next: { revalidate: 7200 }, // 2 hours
       headers: {
         Accept: 'application/json',
@@ -49,16 +58,22 @@ export async function getApod(date?: string): Promise<ApodData> {
         if (!date) {
           cachedApod = { data: apod, timestamp: now };
         }
-        return apod;
+        return withArchivedMedia(apod);
       }
     }
   } catch (err) {
     console.warn('NASA official APOD endpoint failed, attempting NASA Science WP fallback:', err);
   }
 
+  // Never substitute today's APOD for a historical request.
+  const latestSaved = (savedApods as ApodData[])[0];
+  if (!date && latestSaved) return withArchivedMedia(latestSaved);
+  if (date) throw new Error(`APOD unavailable for ${date}`);
+
   // Secondary fallback: NASA Science WordPress endpoint
   try {
     const wpRes = await fetch('https://science.nasa.gov/wp-json/wp/v2/apod-basic?per_page=1', {
+      signal: AbortSignal.timeout(15000),
       next: { revalidate: 7200 },
     });
     if (wpRes.ok) {
@@ -88,8 +103,8 @@ export async function getApod(date?: string): Promise<ApodData> {
   }
 
   // Safe fallback to prevent breaking UI
-  return {
+  return withArchivedMedia({
     ...FALLBACK_APOD,
     date: date || new Date().toISOString().split('T')[0],
-  };
+  });
 }

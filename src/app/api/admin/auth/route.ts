@@ -1,20 +1,20 @@
 import { NextResponse } from 'next/server';
-import { getDbConfig } from '@/lib/db';
+import { adminPassword, createSession, isAdmin, sessionCookie } from '@/lib/admin-session';
 
 export const dynamic = 'force-dynamic';
 
 export async function POST(request: Request) {
   try {
     const { password } = await request.json();
-    const config = getDbConfig();
-    const validPassword = config.adminPassword || 'Kartik040708@@';
+    const validPassword = adminPassword();
 
     if (password === validPassword) {
-      return NextResponse.json({
+      const response = NextResponse.json({
         success: true,
         message: 'Authentication successful',
-        token: 'auth_' + Buffer.from('kartik_admin_session').toString('base64'),
       });
+      response.cookies.set(sessionCookie, createSession(), { httpOnly: true, secure: process.env.NODE_ENV === 'production', sameSite: 'strict', path: '/', maxAge: 8 * 60 * 60 });
+      return response;
     }
 
     return NextResponse.json(
@@ -27,4 +27,14 @@ export async function POST(request: Request) {
       { status: 500 }
     );
   }
+}
+
+export async function GET(request: Request) {
+  return NextResponse.json({ success: isAdmin(request) });
+}
+
+export async function DELETE() {
+  const response = NextResponse.json({ success: true });
+  response.cookies.set(sessionCookie, '', { path: '/', maxAge: 0 });
+  return response;
 }

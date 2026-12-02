@@ -13,7 +13,7 @@ import NewsCard from '@/components/NewsCard';
 import FactCard from '@/components/FactCard';
 import { formatDate } from '@/lib/utils';
 
-export const revalidate = 1800; // 30 minutes ISR revalidation
+export const dynamic = 'force-dynamic';
 
 export default async function HomePage() {
   const [apod, news, dailyFact, discoveries, featuredArticles, galleryItems] = await Promise.all([

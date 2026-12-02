@@ -34,6 +34,7 @@ const SECTION_GROUPS = [
     icon: Compass,
     links: [
       { name: 'Landmark Discoveries', href: '/discoveries', desc: 'JWST, Black holes, Gravitational waves' },
+      { name: 'Content Archive', href: '/archive', desc: 'Saved stories, images and APOD history' },
       { name: 'Daily Space Facts', href: '/facts', desc: 'Verified date-rotating astrophysics facts' },
       { name: 'About & Sources', href: '/about', desc: 'Editorial charter & data pipelines' },
     ],

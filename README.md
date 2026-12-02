@@ -6,6 +6,70 @@ The magazine automatically fetches, normalizes, categorizes, and updates its con
 
 ---
 
+## Durable archives on Netlify
+
+The archive is independent of visitors and of Netlify's temporary function filesystem.
+`.github/workflows/archive.yml` runs every six hours and can also be run from the
+repository's **Actions → Archive space content → Run workflow** menu. It commits
+news feed text, source links, gallery metadata, APOD history and downloaded image
+files to `database/` and `public/archive/`. Existing captures are retained when
+feeds expire, an individual entry is malformed, or a source is unavailable.
+The first push of the archive workflow also triggers a capture.
+Feed catch-up follows up to ten RSS pages per source, stopping at previously
+captured entries or repeated pages. Reaching the limit is reported explicitly.
+
+The site uses those bundled captures on every deployment. `/news` searches and
+paginates the full archive, `/news/[id]` shows the saved feed text, and `/archive`
+links to saved news, photography and APOD history. Feed text can be an excerpt;
+this does not mirror full publisher websites or download videos. Gallery assets
+use NASA's actual asset lists and prefer display-sized images over very large
+originals. Each image download is limited to 20 MB. Source and credit metadata
+remain attached to the corresponding entries.
+
+Successful captures are committed even when another download fails. The workflow
+then reports failure so missing captures are visible, with details in
+`database/archive-status.json`. Failed APOD dates remain queued in
+`database/apod-pending.json`; missing images are retried on subsequent runs.
+An unavailable source or a story that disappeared before its first capture
+cannot be guaranteed to be recoverable. Scheduled Actions can be delayed or
+disabled by GitHub; check the Actions tab if captures stop.
+
+For Netlify deployment:
+
+1. Keep this repository connected to the Netlify site with production branch
+   `main` and active Git builds. Archive commits then cause a new deployment.
+2. Set `ADMIN_PASSWORD` in Netlify's environment variables to a private password.
+   The admin panel now uses an expiring, signed HTTP-only cookie, and article and
+   maintenance writes verify it on the server.
+3. Admin-created articles and their cover/avatar images use **site-wide Netlify
+   Blobs** with strong consistency. They survive redeploys and function restarts;
+   each article has its own storage key. The official Netlify runtime supplies
+   Blobs credentials automatically. A failed image/storage save returns an error
+   rather than claiming the article was published. These live editorial entries
+   are stored in Netlify Blobs, independently of the GitHub feed archive.
+4. Optionally add `NASA_API_KEY` to GitHub **repository Actions secrets** to avoid
+   the shared `DEMO_KEY` limits. If automatic Git builds are disabled, add a
+   Netlify build hook URL as the `NETLIFY_BUILD_HOOK` Actions secret instead.
+
+Local commands:
+
+```bash
+npm run archive       # Fetch and save content/images into this checkout
+npm run test:archive  # Offline regression tests, including persistent storage/session behavior
+npm run build
+```
+
+Local admin articles still use `database/articles.json`; commit this file to
+publish them as bundled entries. The archive job does not modify admin settings
+in `database/config.json`. Maintenance configuration remains separate from the
+durable editorial archive.
+
+References: [Netlify Blobs](https://docs.netlify.com/build/data-and-storage/netlify-blobs/),
+[Netlify Git deployments](https://docs.netlify.com/deploy/create-deploys/),
+[GitHub workflow triggers](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow).
+
+---
+
 ## 🌟 Key Features
 
 ### 1. Autonomous Content Ingestion
@@ -30,7 +94,7 @@ The magazine automatically fetches, normalizes, categorizes, and updates its con
 ## 🚀 Quick Start (Local Development)
 
 ### Prerequisites
-- **Node.js**: v18.17+ (v20 or v24 recommended)
+- **Node.js**: v22.12+ (the Netlify storage SDK requires Node 22 or newer)
 - **npm**: v9+
 
 ### 1. Clone & Install

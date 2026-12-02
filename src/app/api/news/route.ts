@@ -11,8 +11,12 @@ export async function GET(request: Request) {
     const { searchParams } = new URL(request.url);
     const category = searchParams.get('category') as NewsCategory | null;
     const query = searchParams.get('q')?.toLowerCase() || '';
-    const page = parseInt(searchParams.get('page') || '1', 10);
-    const limit = parseInt(searchParams.get('limit') || '12', 10);
+    const positiveInt = (value: string | null, fallback: number, max: number) => {
+      const number = Number(value);
+      return Number.isSafeInteger(number) && number > 0 ? Math.min(number, max) : fallback;
+    };
+    const page = positiveInt(searchParams.get('page'), 1, 1000000);
+    const limit = positiveInt(searchParams.get('limit'), 12, 100);
     const forceRefresh = searchParams.get('refresh') === 'true';
 
     let news = await fetchSpaceNews(forceRefresh);
@@ -32,6 +36,8 @@ export async function GET(request: Request) {
           item.source.toLowerCase().includes(query)
       );
     }
+
+    if (searchParams.get('sort') === 'oldest') news = [...news].reverse();
 
     const total = news.length;
     const startIndex = (page - 1) * limit;

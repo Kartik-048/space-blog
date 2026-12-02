@@ -69,6 +69,7 @@ export default function ApodSection({ initialApod }: ApodSectionProps) {
                 <div className="relative w-full h-full min-h-[380px] sm:min-h-[460px]">
                   <Image
                     src={apod.url}
+                    unoptimized={!apod.url.startsWith('/')}
                     alt={apod.title}
                     fill
                     sizes="(max-width: 1024px) 100vw, 60vw"
@@ -158,6 +159,7 @@ export default function ApodSection({ initialApod }: ApodSectionProps) {
             <div className="relative w-full h-[70vh] sm:h-[80vh]">
               <Image
                 src={apod.hdurl || apod.url}
+                unoptimized={!(apod.hdurl || apod.url).startsWith('/')}
                 alt={apod.title}
                 fill
                 sizes="100vw"

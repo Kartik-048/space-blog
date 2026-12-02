@@ -1,0 +1,58 @@
+name: Archive space content
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/archive*.cjs'
+      - '.github/workflows/archive.yml'
+concurrency:
+  group: space-content-archive
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run test:archive
+      - name: Capture content and images
+        id: capture
+        continue-on-error: true
+        run: npm run archive
+        env:
+          NASA_API_KEY: ${{ secrets.NASA_API_KEY }}
+      - name: Commit successful captures even if some sources failed
+        id: commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add database/news_archive.json database/gallery_archive.json database/apod_archive.json database/apod-pending.json database/media-manifest.json database/archive-status.json public/archive
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: archive space content and images'
+            git pull --rebase origin main
+            git push origin HEAD:main
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Trigger Netlify build when a hook is configured
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          NETLIFY_BUILD_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: |
+          if [ -n "$NETLIFY_BUILD_HOOK" ]; then
+            curl --fail --retry 3 -X POST "$NETLIFY_BUILD_HOOK"
+          fi
+      - name: Report incomplete captures
+        if: steps.capture.outcome == 'failure'
+        run: |
+          echo 'Some captures failed. Successful captures were committed; see database/archive-status.json for retry details.'
+          exit 1

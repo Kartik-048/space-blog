@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { Newspaper, Filter, Search, RefreshCw, Radio, Sparkles, Check } from 'lucide-react';
 import { NewsCategory, NewsItem } from '@/lib/types';
 import NewsCard from '@/components/NewsCard';
@@ -26,16 +26,26 @@ export default function SpaceNewsPage() {
   const [refreshSuccess, setRefreshSuccess] = useState(false);
   const [reconnectionReport, setReconnectionReport] = useState<any>(null);
 
+  const [page, setPage] = useState(1);
+  const [pagination, setPagination] = useState({ total: 0, totalPages: 1 });
+  const [error, setError] = useState('');
+  const requestId = useRef(0);
+
   const loadNews = async (forceRefresh = false) => {
+    const currentRequest = ++requestId.current;
+    setError('');
     if (forceRefresh) setIsRefreshing(true);
     else setIsLoading(true);
 
     try {
-      const url = `/api/news?limit=100${forceRefresh ? '&refresh=true' : ''}`;
+      const url = `/api/news?limit=24&page=${page}&category=${encodeURIComponent(selectedCategory)}&q=${encodeURIComponent(searchQuery)}&sort=${sortOrder}${forceRefresh ? '&refresh=true' : ''}`;
       const res = await fetch(url);
+      if (!res.ok) throw new Error('News request failed');
       if (res.ok) {
         const json = await res.json();
+        if (currentRequest !== requestId.current) return;
         if (json.data) {
+          setPagination(json.pagination);
           setNews(json.data);
           if (json.reconnectionReport) {
             setReconnectionReport(json.reconnectionReport);
@@ -47,33 +57,20 @@ export default function SpaceNewsPage() {
         }
       }
     } catch (err) {
-      console.error('Failed to load space news:', err);
+      if (currentRequest === requestId.current) setError('Could not load the archive. Please try refreshing.');
     } finally {
-      setIsLoading(false);
-      setIsRefreshing(false);
+      if (currentRequest === requestId.current) { setIsLoading(false); setIsRefreshing(false); }
     }
   };
 
   useEffect(() => {
-    loadNews();
-  }, []);
+    // Debounce typing and invalidate stale responses when filters change.
+    requestId.current++;
+    const timer = setTimeout(() => { loadNews(); }, 250);
+    return () => { clearTimeout(timer); requestId.current++; };
+  }, [page, selectedCategory, searchQuery, sortOrder]);
 
-  // Filter & sort
-  const filteredNews = news
-    .filter(item => {
-      const matchCat = selectedCategory === 'All' || item.category === selectedCategory;
-      const matchQuery =
-        !searchQuery ||
-        item.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        item.summary.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        item.source.toLowerCase().includes(searchQuery.toLowerCase());
-      return matchCat && matchQuery;
-    })
-    .sort((a, b) => {
-      const timeA = new Date(a.pubDate).getTime();
-      const timeB = new Date(b.pubDate).getTime();
-      return sortOrder === 'newest' ? timeB - timeA : timeA - timeB;
-    });
+  const filteredNews = news;
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
@@ -127,7 +124,7 @@ export default function SpaceNewsPage() {
           {CATEGORIES.map(cat => (
             <button
               key={cat}
-              onClick={() => setSelectedCategory(cat)}
+              onClick={() => { setSelectedCategory(cat); setPage(1); }}
               className={`px-3 py-1.5 rounded-full text-xs font-mono transition-all cursor-pointer whitespace-nowrap ${
                 selectedCategory === cat
                   ? 'bg-cosmic-cyan text-space-950 font-bold shadow-glow-cyan'
@@ -146,7 +143,7 @@ export default function SpaceNewsPage() {
             <input
               type="text"
               value={searchQuery}
-              onChange={e => setSearchQuery(e.target.value)}
+              onChange={e => { setSearchQuery(e.target.value); setPage(1); }}
               placeholder="Search news titles, missions, or keywords..."
               className="w-full pl-9 pr-3 py-1.5 bg-space-950 border border-white/10 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-cosmic-cyan transition-colors"
             />
@@ -156,7 +153,7 @@ export default function SpaceNewsPage() {
             {/* Sort Order */}
             <select
               value={sortOrder}
-              onChange={e => setSortOrder(e.target.value as 'newest' | 'oldest')}
+              onChange={e => { setSortOrder(e.target.value as 'newest' | 'oldest'); setPage(1); }}
               className="bg-space-950 text-slate-300 border border-white/10 rounded-xl px-3 py-1.5 text-xs font-mono focus:outline-none focus:border-cosmic-cyan cursor-pointer"
             >
               <option value="newest">Sort: Newest First</option>
@@ -186,6 +183,8 @@ export default function SpaceNewsPage() {
         </div>
       </div>
 
+      {error && <p role="alert" className="text-amber-400 mb-4">{error}</p>}
+      <p className="text-sm text-slate-400 mb-5">{pagination.total} stories in the archive · Page {page} of {Math.max(1, pagination.totalPages)}</p>
       {/* Loading state */}
       {isLoading ? (
         <div className="py-20 text-center text-cosmic-cyan font-mono text-xs flex items-center justify-center space-x-2">
@@ -214,6 +213,11 @@ export default function SpaceNewsPage() {
         </div>
       )}
 
+      <nav aria-label="News archive pagination" className="flex justify-center items-center gap-6 mt-8">
+        <button disabled={page <= 1 || isLoading} onClick={() => setPage(p => p - 1)} className="text-cosmic-cyan disabled:opacity-30">← Previous</button>
+        <span className="text-sm text-slate-400">{page} / {Math.max(1, pagination.totalPages)}</span>
+        <button disabled={page >= pagination.totalPages || isLoading} onClick={() => setPage(p => p + 1)} className="text-cosmic-cyan disabled:opacity-30">Next →</button>
+      </nav>
       {/* Attribution & Legal Notice */}
       <div className="mt-16 p-6 rounded-2xl border border-white/10 bg-space-950 text-xs text-slate-400 font-mono space-y-2">
         <div className="flex items-center space-x-2 text-cosmic-cyan">

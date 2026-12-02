@@ -1,6 +1,9 @@
 import fs from 'fs';
 import path from 'path';
 import { Article, NewsItem } from './types';
+import bundledNews from '../../database/news_archive.json';
+import bundledArticles from '../../database/articles.json';
+import { mergeNews } from '../../scripts/archive-core.cjs';
 
 // Primary DB dir in project root; fallback to /tmp if filesystem is read-only (e.g. serverless/Netlify)
 const PRIMARY_DB_DIR = path.join(process.cwd(), 'database');
@@ -118,17 +121,15 @@ export function getDbArticles(): Article[] {
   } catch (err) {
     console.warn('Error reading articles file:', err);
   }
-  return inMemoryArticles || [];
+  return inMemoryArticles || (bundledArticles as Article[]);
 }
 
 export function saveDbArticles(articles: Article[]): void {
+  const articlesFile = getFilePath('articles.json');
+  const temporary = `${articlesFile}.${process.pid}.${Date.now()}.tmp`;
+  fs.writeFileSync(temporary, JSON.stringify(articles, null, 2), 'utf-8');
+  fs.renameSync(temporary, articlesFile);
   inMemoryArticles = articles;
-  try {
-    const articlesFile = getFilePath('articles.json');
-    fs.writeFileSync(articlesFile, JSON.stringify(articles, null, 2), 'utf-8');
-  } catch (err) {
-    console.warn('Could not write articles.json to disk, retained in memory:', err);
-  }
 }
 
 export function getDbNews(): NewsItem[] {
@@ -136,13 +137,13 @@ export function getDbNews(): NewsItem[] {
     const newsFile = getFilePath('news_archive.json');
     if (fs.existsSync(newsFile)) {
       const data = fs.readFileSync(newsFile, 'utf-8');
-      inMemoryNews = JSON.parse(data);
+      inMemoryNews = mergeNews(JSON.parse(data), bundledNews) as NewsItem[];
       return inMemoryNews || [];
     }
   } catch (err) {
     console.warn('Error reading news file:', err);
   }
-  return inMemoryNews || [];
+  return mergeNews(inMemoryNews || [], bundledNews) as NewsItem[];
 }
 
 export function saveDbNews(news: NewsItem[]): void {

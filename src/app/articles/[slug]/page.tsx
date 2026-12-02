@@ -13,13 +13,10 @@ interface ArticlePageProps {
   };
 }
 
-export async function generateStaticParams() {
-  const articles = getAllArticles();
-  return articles.map(a => ({ slug: a.slug }));
-}
+export const dynamic = 'force-dynamic';
 
 export async function generateMetadata({ params }: ArticlePageProps): Promise<Metadata> {
-  const article = getArticleBySlug(params.slug);
+  const article = await getArticleBySlug(params.slug);
   if (!article) return { title: 'Article Not Found — Astronomia' };
 
   return {
@@ -33,13 +30,13 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
   };
 }
 
-export default function ArticleSlugPage({ params }: ArticlePageProps) {
-  const article = getArticleBySlug(params.slug);
+export default async function ArticleSlugPage({ params }: ArticlePageProps) {
+  const article = await getArticleBySlug(params.slug);
   if (!article) {
     notFound();
   }
 
-  const related = getRelatedArticles(article.slug, article.category, 2);
+  const related = await getRelatedArticles(article.slug, article.category, 2);
 
   // Format content paragraphs
   const paragraphs = article.content.split('\n\n');

@@ -27,6 +27,7 @@ export interface NewsItem {
   source: string;
   author?: string;
   summary: string;
+  content?: string;
   thumbnail: string;
   category: NewsCategory;
   tags?: string[];

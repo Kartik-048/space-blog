@@ -36,7 +36,7 @@ export default function GalleryGrid({ initialItems }: GalleryGridProps) {
       const res = await fetch(`/api/gallery?category=${encodeURIComponent(cat)}${searchQuery ? `&q=${encodeURIComponent(searchQuery)}` : ''}`);
       if (res.ok) {
         const json = await res.json();
-        if (json.data && json.data.length > 0) {
+        if (json.data) {
           setItems(json.data);
         }
       }
@@ -120,6 +120,7 @@ export default function GalleryGrid({ initialItems }: GalleryGridProps) {
             <div className="relative aspect-[4/3] w-full overflow-hidden bg-space-950">
               <Image
                 src={item.thumbUrl}
+                unoptimized={!item.thumbUrl.startsWith('/')}
                 alt={item.title}
                 fill
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
@@ -193,6 +194,7 @@ export default function GalleryGrid({ initialItems }: GalleryGridProps) {
             <div className="relative lg:w-3/5 min-h-[350px] sm:min-h-[480px] bg-black flex items-center justify-center">
               <Image
                 src={activeItem.highResUrl || activeItem.thumbUrl}
+                unoptimized={!(activeItem.highResUrl || activeItem.thumbUrl).startsWith('/')}
                 alt={activeItem.title}
                 fill
                 sizes="(max-width: 1024px) 100vw, 60vw"

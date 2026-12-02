@@ -33,6 +33,7 @@ export default function NewsCard({ news, variant = 'standard' }: NewsCardProps) 
         <div className="relative md:w-1/2 min-h-[260px] sm:min-h-[320px] overflow-hidden bg-space-950">
           <Image
             src={news.thumbnail}
+            unoptimized={!news.thumbnail.startsWith('/')}
             alt={news.title}
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
@@ -60,7 +61,7 @@ export default function NewsCard({ news, variant = 'standard' }: NewsCardProps) 
             </div>
 
             <h3 className="text-lg sm:text-xl font-serif font-bold text-white group-hover:text-cosmic-cyan transition-colors leading-snug mb-3">
-              <a href={news.link} target="_blank" rel="noopener noreferrer">
+              <a href={`/news/${news.id}`}>
                 {news.title}
               </a>
             </h3>
@@ -75,9 +76,7 @@ export default function NewsCard({ news, variant = 'standard' }: NewsCardProps) 
               Verified Primary Source
             </span>
             <a
-              href={news.link}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={`/news/${news.id}`}
               className="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-lg bg-cosmic-cyan/15 hover:bg-cosmic-cyan/25 text-cosmic-cyan border border-cosmic-cyan/30 text-xs font-mono font-medium transition-colors"
             >
               <span>READ MORE</span>
@@ -96,6 +95,7 @@ export default function NewsCard({ news, variant = 'standard' }: NewsCardProps) 
         <div className="relative w-full h-48 overflow-hidden bg-space-950">
           <Image
             src={news.thumbnail}
+            unoptimized={!news.thumbnail.startsWith('/')}
             alt={news.title}
             fill
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
@@ -119,7 +119,7 @@ export default function NewsCard({ news, variant = 'standard' }: NewsCardProps) 
           </div>
 
           <h3 className="text-base font-serif font-bold text-white group-hover:text-cosmic-cyan transition-colors leading-snug line-clamp-2 mb-2">
-            <a href={news.link} target="_blank" rel="noopener noreferrer">
+            <a href={`/news/${news.id}`}>
               {news.title}
             </a>
           </h3>
@@ -136,9 +136,7 @@ export default function NewsCard({ news, variant = 'standard' }: NewsCardProps) 
           {news.author || news.source}
         </span>
         <a
-          href={news.link}
-          target="_blank"
-          rel="noopener noreferrer"
+          href={`/news/${news.id}`}
           className="inline-flex items-center space-x-1 text-xs font-mono font-medium text-cosmic-cyan hover:text-white transition-colors"
         >
           <span>READ MORE</span>

@@ -1,0 +1,29 @@
+{
+  "completedAt": "2026-12-02T00:30:13.428Z",
+  "news": 86,
+  "gallery": 88,
+  "apods": 5,
+  "archivedImages": 248,
+  "downloaded": 26,
+  "pendingApodDates": 4,
+  "errors": [
+    "APOD 2026-11-27: HTTP 503",
+    "APOD 2026-11-30: HTTP 503",
+    "APOD 2026-12-01: HTTP 503",
+    "APOD 2026-12-02: HTTP 503"
+  ],
+  "imageErrors": [
+    {
+      "url": "https://images-assets.nasa.gov/image/PIA26398/PIA26398~orig.jpg",
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://images-assets.nasa.gov/image/PIA22088/PIA22088~orig.jpg",
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://images-assets.nasa.gov/image/PIA21978/PIA21978~orig.jpg",
+      "error": "HTTP 403"
+    }
+  ]
+}

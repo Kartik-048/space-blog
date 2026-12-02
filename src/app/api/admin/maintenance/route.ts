@@ -8,6 +8,7 @@ import {
   ReconnectionReport,
 } from '@/lib/db';
 import { syncNewsCatchup } from '@/lib/rss';
+import { isAdmin } from '@/lib/admin-session';
 
 export const dynamic = 'force-dynamic';
 
@@ -32,6 +33,7 @@ export async function GET() {
 }
 
 export async function POST(request: Request) {
+  if (!isAdmin(request)) return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
   try {
     const body = await request.json();
     const isMaintenance = Boolean(body.maintenanceMode);

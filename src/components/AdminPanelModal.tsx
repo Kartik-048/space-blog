@@ -75,12 +75,10 @@ export default function AdminPanelModal({ isOpen, onClose }: AdminPanelModalProp
     if (isOpen) {
       document.body.style.overflow = 'hidden';
 
-      // Check session
-      const savedAuth = sessionStorage.getItem('astronomia_admin_auth');
-      if (savedAuth === 'granted') {
-        setIsAuthenticated(true);
-        loadAdminData();
-      }
+      fetch('/api/admin/auth').then(res => res.json()).then(data => {
+        setIsAuthenticated(Boolean(data.success));
+        if (data.success) loadAdminData();
+      }).catch(() => setIsAuthenticated(false));
     } else {
       document.body.style.overflow = 'unset';
     }
@@ -141,7 +139,6 @@ export default function AdminPanelModal({ isOpen, onClose }: AdminPanelModalProp
 
       if (data.success) {
         setIsAuthenticated(true);
-        sessionStorage.setItem('astronomia_admin_auth', 'granted');
         setPasswordInput('');
         loadAdminData();
       } else {
@@ -273,7 +270,7 @@ export default function AdminPanelModal({ isOpen, onClose }: AdminPanelModalProp
       });
       const data = await res.json();
       if (data.success) {
-        setArticles([newArt, ...articles.filter(a => a.slug !== slug)]);
+        setArticles([data.article, ...articles.filter(a => a.slug !== slug)]);
         setArticleSaved(true);
         setNewTitle('');
         setNewExcerpt('');
@@ -282,6 +279,8 @@ export default function AdminPanelModal({ isOpen, onClose }: AdminPanelModalProp
           setArticleSaved(false);
           setActiveTab('articles');
         }, 1500);
+      } else {
+        alert(data.error || 'The article could not be saved.');
       }
     } catch (err: any) {
       alert('Failed to save to local database: ' + err.message);
@@ -305,6 +304,7 @@ export default function AdminPanelModal({ isOpen, onClose }: AdminPanelModalProp
   };
 
   const handleLogout = () => {
+    fetch('/api/admin/auth', { method: 'DELETE' });
     sessionStorage.removeItem('astronomia_admin_auth');
     setIsAuthenticated(false);
   };
