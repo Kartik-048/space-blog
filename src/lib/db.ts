@@ -4,12 +4,14 @@ import { Article, NewsItem } from './types';
 import bundledNews from '../../database/news_archive.json';
 import bundledArticles from '../../database/articles.json';
 import { mergeNews } from '../../scripts/archive-core.cjs';
+import { databaseDirectory, prepareDatabase, withoutPassword } from '../../scripts/local-db.cjs';
 
-// Primary DB dir in project root; fallback to /tmp if filesystem is read-only (e.g. serverless/Netlify)
-const PRIMARY_DB_DIR = path.join(process.cwd(), 'database');
-const FALLBACK_DB_DIR = path.join(process.platform === 'win32' ? process.env.TEMP || 'C:\\temp' : '/tmp', 'astronomia_db');
+// Windows uses a durable D-drive folder. Hosted Linux functions retain their /tmp cache.
+const PRIMARY_DB_DIR = databaseDirectory();
+const FALLBACK_DB_DIR = path.join('/tmp', 'astronomia_db');
 
 let activeDbDir = PRIMARY_DB_DIR;
+let dbInitialized = false;
 
 export interface ReconnectionReport {
   reconnectedAt: string;
@@ -23,7 +25,6 @@ export interface ReconnectionReport {
 export interface DbConfig {
   maintenanceMode: boolean;
   maintenanceMessage: string;
-  adminPassword?: string;
   autoSync: boolean;
   lastSync: string;
   turnedOffAt?: string | null;
@@ -37,25 +38,17 @@ let inMemoryNews: NewsItem[] | null = null;
 let inMemoryArticles: Article[] | null = null;
 
 export function ensureDbDir(): string {
+  if (dbInitialized) return activeDbDir;
   try {
-    if (!fs.existsSync(activeDbDir)) {
-      fs.mkdirSync(activeDbDir, { recursive: true });
-    }
-    // Test write permission
-    const testFile = path.join(activeDbDir, '.write-test');
-    fs.writeFileSync(testFile, 'ok', 'utf-8');
-    fs.unlinkSync(testFile);
+    prepareDatabase(activeDbDir);
+    dbInitialized = true;
     return activeDbDir;
-  } catch {
-    // Switch to fallback temp directory
+  } catch (error) {
+    // Local/custom storage must never silently move back to temporary storage.
+    if (process.platform === 'win32' || process.env.ASTRONOMIA_DB_DIR) throw error;
     activeDbDir = FALLBACK_DB_DIR;
-    try {
-      if (!fs.existsSync(activeDbDir)) {
-        fs.mkdirSync(activeDbDir, { recursive: true });
-      }
-    } catch {
-      // Memory fallback only
-    }
+    prepareDatabase(activeDbDir);
+    dbInitialized = true;
     return activeDbDir;
   }
 }
@@ -69,7 +62,6 @@ export function getDbConfig(): DbConfig {
   const defaultConfig: DbConfig = {
     maintenanceMode: false,
     maintenanceMessage: "Astronomia is currently under maintenance. We'll be back soon with your daily dose of space blogs!! ",
-    adminPassword: 'Kartik040708@@',
     autoSync: true,
     lastSync: new Date().toISOString(),
     turnedOffAt: null,
@@ -82,7 +74,7 @@ export function getDbConfig(): DbConfig {
     if (fs.existsSync(configFile)) {
       const data = fs.readFileSync(configFile, 'utf-8');
       const parsed = JSON.parse(data);
-      const loaded: DbConfig = { ...defaultConfig, ...parsed };
+      const loaded: DbConfig = { ...defaultConfig, ...withoutPassword(parsed) };
       inMemoryConfig = loaded;
       return loaded;
     }
@@ -97,7 +89,7 @@ export function getDbConfig(): DbConfig {
 
 export function saveDbConfig(config: Partial<DbConfig>): DbConfig {
   const current = getDbConfig();
-  const updated: DbConfig = { ...current, ...config };
+  const updated: DbConfig = { ...current, ...withoutPassword(config) };
   inMemoryConfig = updated;
 
   try {

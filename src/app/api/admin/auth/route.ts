@@ -7,6 +7,9 @@ export async function POST(request: Request) {
   try {
     const { password } = await request.json();
     const validPassword = adminPassword();
+    if (!validPassword) {
+      return NextResponse.json({ success: false, error: 'Admin access is not configured. Set ADMIN_PANEL on the server.' }, { status: 503 });
+    }
 
     if (password === validPassword) {
       const response = NextResponse.json({

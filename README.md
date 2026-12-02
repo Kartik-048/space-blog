@@ -38,7 +38,7 @@ For Netlify deployment:
 
 1. Keep this repository connected to the Netlify site with production branch
    `main` and active Git builds. Archive commits then cause a new deployment.
-2. Set `ADMIN_PASSWORD` in Netlify's environment variables to a private password.
+2. Set `ADMIN_PANEL` in Netlify's environment variables to a private password.
    The admin panel now uses an expiring, signed HTTP-only cookie, and article and
    maintenance writes verify it on the server.
 3. Admin-created articles and their cover/avatar images use **site-wide Netlify
@@ -59,9 +59,20 @@ npm run test:archive  # Offline regression tests, including persistent storage/s
 npm run build
 ```
 
-Local admin articles still use `database/articles.json`; commit this file to
-publish them as bundled entries. The archive job does not modify admin settings
-in `database/config.json`. Maintenance configuration remains separate from the
+On Windows, local runtime settings, articles and news use
+`D:\Astronomia\database`. The first run copies existing JSON data from the old
+`%TEMP%\astronomia_db` folder and the repository's `database/` seeds, merging
+articles/news without deleting either source. Existing destination settings win.
+Use `ASTRONOMIA_DB_DIR` to select another absolute local path. A local write
+failure is reported instead of silently switching back to temporary storage.
+`npm run archive` continues to write the repository's versioned `database/` and
+`public/archive/` snapshots for GitHub/Netlify deployment. To publish local admin
+articles as bundled entries, copy the local `articles.json` into the repository's
+`database/articles.json` and commit it. Netlify-hosted editorial data remains in
+Netlify Blobs; Netlify cannot access a drive on your PC. The admin password is
+read only from the server's `ADMIN_PANEL` environment variable and is never
+stored in database JSON. Admin login stays disabled when it is unset.
+The archive job does not modify admin settings in `database/config.json`. Maintenance configuration remains separate from the
 durable editorial archive.
 
 References: [Netlify Blobs](https://docs.netlify.com/build/data-and-storage/netlify-blobs/),
