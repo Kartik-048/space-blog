@@ -1,28 +1,83 @@
 {
-  "completedAt": "2026-12-02T00:40:53.648Z",
-  "news": 86,
+  "completedAt": "2026-12-03T07:45:38.146Z",
+  "news": 159,
   "gallery": 88,
   "apods": 5,
-  "archivedImages": 248,
-  "downloaded": 0,
-  "pendingApodDates": 4,
+  "archivedImages": 289,
+  "downloaded": 41,
+  "pendingApodDates": 5,
   "errors": [
-    "APOD 2026-11-27: The operation was aborted due to timeout",
+    "NASA Science Directorate: reached 10-page catch-up limit; older history may still be missing",
+    "NASA News Release: HTTP 429",
+    "APOD 2026-11-27: HTTP 503",
     "APOD 2026-11-30: HTTP 503",
     "APOD 2026-12-01: HTTP 503",
-    "APOD 2026-12-02: HTTP 503"
+    "APOD 2026-12-02: The operation was aborted due to timeout",
+    "APOD 2026-12-03: The operation was aborted due to timeout"
   ],
   "imageErrors": [
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427194.jpg?w=1536",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/10/1-closeup-of-teghaza-001-mars-meteorite.jpg?w=300",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/04/wallops-island-ranage-photo-march-2026-credit-patrick-j-hendrickson.jpg?w=2048",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2017/04/ksc-20240417-ph-kls15-0006-rotated.jpg?w=768",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss-12-01-26.png?w=1280",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-cygusxl-ng25-capture-120126.jpg?w=1798",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/09/sequence-01-00-00-09-19-still001.png?w=1536",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/03/progress-94-approaches-station.jpg?w=1402",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/09/new-nasa-logo.png?w=768",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/11/ashley-knight-and-parents.jpg?w=1504",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0274930orig.jpg?w=2048",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/06/lrc-2026-ocio-p-01883-image-1.jpg?resize=1024%2C683",
+      "error": "HTTP 429"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/06/sr-1-freedom-11-6-2026.png?w=2048",
+      "error": "HTTP 429"
+    },
     {
       "url": "https://images-assets.nasa.gov/image/PIA26398/PIA26398~orig.jpg",
       "error": "HTTP 403"
     },
     {
-      "url": "https://images-assets.nasa.gov/image/PIA21978/PIA21978~orig.jpg",
+      "url": "https://images-assets.nasa.gov/image/PIA22088/PIA22088~orig.jpg",
       "error": "HTTP 403"
     },
     {
-      "url": "https://images-assets.nasa.gov/image/PIA22088/PIA22088~orig.jpg",
+      "url": "https://images-assets.nasa.gov/image/PIA21978/PIA21978~orig.jpg",
       "error": "HTTP 403"
     }
   ]
