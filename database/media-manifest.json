@@ -1906,5 +1906,119 @@
     "bytes": 128232,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-04T08:02:34.305Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080": {
+    "path": "/archive/e8b08554602e6e85f5aa92d3c01c22474e86e7e4cb2f7e09d2d56f79cb842b05.jpg",
+    "bytes": 38292,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-04T20:58:59.005Z"
+  },
+  "https://images-assets.nasa.gov/image/art002e016281/art002e016281~large.jpg?crop=faces%2Cfocalpoint&fit=clip&h=1440&w=1920": {
+    "path": "/archive/2d5469b2358a01cabdaa6e35d707c343e5a69dbbf655449799489bfba988495b.jpg",
+    "bytes": 135994,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-04T20:58:59.052Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg?w=2048": {
+    "path": "/archive/39e884292ac67cfea5ef7c53c160cd0f739cd6b202d227ad51f0ca1e8ba08cf4.jpg",
+    "bytes": 267951,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-04T20:58:59.081Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/ep447-beyond-the-spark-the-oxygen-team-protecting-spaceflight-thumbnail.png?w=300": {
+    "path": "/archive/00df81fb8d689bf7305aa451231de0f8da9f29a36913b23478ee9d4e8ca5a901.png",
+    "bytes": 51066,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-04T20:58:59.104Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=300": {
+    "path": "/archive/fe06719ffb4068753d46a0d605075f6b98370ad44b79536e8328aa816d148bfc.jpg",
+    "bytes": 8499,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-04T20:58:59.206Z"
+  },
+  "https://images-assets.nasa.gov/image/iss075e0281361/iss075e0281361~large.jpg?w=1920": {
+    "path": "/archive/4a8136798d3075005c7f2a77037d0b5998fd7096c466e1852d018bbd50f9d859.jpg",
+    "bytes": 356678,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-04T20:58:59.270Z"
+  },
+  "http://images-assets.nasa.gov/image/KSC-20261203-PH-CSH01-0008/KSC-20261203-PH-CSH01-0008~large.jpg": {
+    "path": "/archive/199241de0deeb08ece48800e3cf160030ade6f9ed2a4e5649822fbaaa6641c12.jpg",
+    "bytes": 395737,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-04T20:59:00.465Z"
+  },
+  "https://images-assets.nasa.gov/image/KSC-20261203-PH-CSH01-0008/KSC-20261203-PH-CSH01-0008~thumb.jpg": {
+    "path": "/archive/7cce66821b6ea526273149ea58dd981e559a844d37b17fc782d4e1f400eb14e9.jpg",
+    "bytes": 64628,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-04T20:59:00.488Z"
+  },
+  "https://images-assets.nasa.gov/image/KSC-20261203-PH-CSH01-0010/KSC-20261203-PH-CSH01-0010~thumb.jpg": {
+    "path": "/archive/f9ddecfcf917e33a040a9164aaab95b63c04e6a1d7bcbc5f16bf12ca871e561d.jpg",
+    "bytes": 57083,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-04T20:59:00.555Z"
+  },
+  "http://images-assets.nasa.gov/image/KSC-20261203-PH-CSH01-0010/KSC-20261203-PH-CSH01-0010~large.jpg": {
+    "path": "/archive/1136aa3545b8798baad8bc083906e880be34f8863c13821e941b180a799ca71b.jpg",
+    "bytes": 320499,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-04T20:59:00.753Z"
+  },
+  "http://images-assets.nasa.gov/image/KSC-20261203-PH-CSH01-0004/KSC-20261203-PH-CSH01-0004~large.jpg": {
+    "path": "/archive/db80625ba4c8981354e8b83dbe0ed6359679b6da68ae59a04019b69f2da50d2e.jpg",
+    "bytes": 389764,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-04T20:59:00.843Z"
+  },
+  "https://images-assets.nasa.gov/image/KSC-20261203-PH-CSH01-0004/KSC-20261203-PH-CSH01-0004~thumb.jpg": {
+    "path": "/archive/5ea4d14104e50e2a42c69a14c5f0a5bfa747f24eca16178d3124ad8a6b3da994.jpg",
+    "bytes": 63200,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-04T20:59:00.858Z"
+  },
+  "https://images-assets.nasa.gov/image/KSC-20261203-PH-CSH01-0012/KSC-20261203-PH-CSH01-0012~thumb.jpg": {
+    "path": "/archive/95d8dc4fa27eaf25dc7ad8acbba561b18121a42b9f4aa468a7a6d0120b97e180.jpg",
+    "bytes": 67114,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-04T20:59:01.035Z"
+  },
+  "http://images-assets.nasa.gov/image/KSC-20261203-PH-CSH01-0012/KSC-20261203-PH-CSH01-0012~large.jpg": {
+    "path": "/archive/ae5a1eb806620415fae1db2a3e2fdeda1f456e879c21be99ed2759cd302e8b00.jpg",
+    "bytes": 424563,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-04T20:59:01.098Z"
+  },
+  "https://images-assets.nasa.gov/image/KSC-20261203-PH-CSH01-0005/KSC-20261203-PH-CSH01-0005~thumb.jpg": {
+    "path": "/archive/a7258bce3bdf84341ecd92a8125dabbf207b2643a8686b9841f30f44ad7b0c0a.jpg",
+    "bytes": 65164,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-04T20:59:01.170Z"
+  },
+  "http://images-assets.nasa.gov/image/KSC-20261203-PH-CSH01-0005/KSC-20261203-PH-CSH01-0005~large.jpg": {
+    "path": "/archive/68fdfcb103db0230493a51154aa5417eea88487014d3413a261bdf6901909011.jpg",
+    "bytes": 412772,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-04T20:59:01.323Z"
+  },
+  "http://images-assets.nasa.gov/image/KSC-20261203-PH-CSH01-0001/KSC-20261203-PH-CSH01-0001~large.jpg": {
+    "path": "/archive/346aa9b3eddcb526f67d0bcb0ddc9c43338a14de6ab918650fb84cc76a6e2d21.jpg",
+    "bytes": 363450,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-04T20:59:01.447Z"
+  },
+  "https://images-assets.nasa.gov/image/KSC-20261203-PH-CSH01-0001/KSC-20261203-PH-CSH01-0001~thumb.jpg": {
+    "path": "/archive/e4d64c8f66f848ffae4046fa1a4c856b214f78057ab6ce283035ee6e29678b0e.jpg",
+    "bytes": 55945,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-04T20:59:01.468Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/08/stmd-exteriorlunarbase-hdlandscapeversion-2026-0521.png?w=2048": {
+    "path": "/archive/d8f5c5ba0f4f74d521bbcea1072ccce8414ff648c20520035fdba5b4ec73693e.png",
+    "bytes": 1205942,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-04T20:59:01.904Z"
   }
 }
