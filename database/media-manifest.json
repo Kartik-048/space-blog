@@ -2050,5 +2050,11 @@
     "bytes": 357061,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-05T08:00:31.824Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2025/05/empower-earth.jpeg?w=2048": {
+    "path": "/archive/668ce0013b168cb4b539acdd0982545e835f3d0553d563e63d0a32f4d34a3e1b.jpg",
+    "bytes": 502721,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-05T20:41:02.359Z"
   }
 }
