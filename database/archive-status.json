@@ -1,20 +1,26 @@
 {
-  "completedAt": "2026-12-04T20:59:01.905Z",
-  "news": 194,
+  "completedAt": "2026-12-05T08:00:32.826Z",
+  "news": 201,
   "gallery": 94,
   "apods": 5,
-  "archivedImages": 337,
-  "downloaded": 19,
-  "pendingApodDates": 6,
+  "archivedImages": 342,
+  "downloaded": 5,
+  "pendingApodDates": 7,
   "errors": [
+    "NASA News Release: HTTP 429",
     "APOD 2026-11-27: HTTP 503",
     "APOD 2026-11-30: HTTP 503",
-    "APOD 2026-12-01: HTTP 503",
+    "APOD 2026-12-01: The operation was aborted due to timeout",
     "APOD 2026-12-02: HTTP 503",
     "APOD 2026-12-03: HTTP 503",
-    "APOD 2026-12-04: HTTP 429"
+    "APOD 2026-12-04: HTTP 429",
+    "APOD 2026-12-05: HTTP 429"
   ],
   "imageErrors": [
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/05/empower-earth.jpeg?w=2048",
+      "error": "HTTP 429"
+    },
     {
       "url": "https://images-assets.nasa.gov/image/PIA26398/PIA26398~orig.jpg",
       "error": "HTTP 403"

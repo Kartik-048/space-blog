@@ -2020,5 +2020,35 @@
     "bytes": 1205942,
     "contentType": "image/png",
     "archivedAt": "2026-12-04T20:59:01.904Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619": {
+    "path": "/archive/b2d936f195fae7400d7c108642a0d7a390a3d5caf8a6172414805987e121e7be.jpg",
+    "bytes": 319423,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-05T08:00:31.495Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1648": {
+    "path": "/archive/02e5d2fb9215b85112de97153d09ac830d0298074bcd82bf6bbca2aa7394a0a7.jpg",
+    "bytes": 240369,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-05T08:00:31.497Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/daphne/DAPHNE%20Illustration.jpg?fit=clip&h=1007&w=1251": {
+    "path": "/archive/f616f18e14cffcd438f380776766e6fb282a5142a5a9990aafd4c68c1e4481d3.jpg",
+    "bytes": 232484,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-05T08:00:31.574Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/cinema/CINEMACoverComp_Upscale.png?fit=clip&h=1280&w=1001": {
+    "path": "/archive/fde9c87c6dde868e404e8aa866f080ed93488d82f6356974cd57c5385539641a.png",
+    "bytes": 1395830,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-05T08:00:31.666Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2025/05/discover.jpeg?w=2048": {
+    "path": "/archive/40d2cb1034d79f82e436adfc96746bb8c56768f83a1e121b4e08f64aca248ddc.jpg",
+    "bytes": 357061,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-05T08:00:31.824Z"
   }
 }
