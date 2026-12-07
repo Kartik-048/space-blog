@@ -2056,5 +2056,17 @@
     "bytes": 502721,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-05T20:41:02.359Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1824": {
+    "path": "/archive/e37d556b32720de4f89f7b49413fa83059f17e605d97716cda0672346f7480b5.jpg",
+    "bytes": 294744,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-07T08:30:51.876Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940.jpg?w=2048": {
+    "path": "/archive/1a522dbab448416eca2cf7911b79d37dcc6aa35a0c39862b2c707a44dd785766.jpg",
+    "bytes": 585231,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-07T08:30:52.546Z"
   }
 }

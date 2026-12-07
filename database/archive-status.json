@@ -1,32 +1,33 @@
 {
-  "completedAt": "2026-12-06T20:42:27.749Z",
-  "news": 202,
+  "completedAt": "2026-12-07T08:30:52.675Z",
+  "news": 204,
   "gallery": 94,
   "apods": 5,
-  "archivedImages": 343,
-  "downloaded": 0,
-  "pendingApodDates": 8,
+  "archivedImages": 345,
+  "downloaded": 2,
+  "pendingApodDates": 9,
   "errors": [
-    "APOD 2026-11-27: The operation was aborted due to timeout",
-    "APOD 2026-11-30: HTTP 503",
-    "APOD 2026-12-01: The operation was aborted due to timeout",
+    "APOD 2026-11-27: HTTP 503",
+    "APOD 2026-11-30: The operation was aborted due to timeout",
+    "APOD 2026-12-01: HTTP 503",
     "APOD 2026-12-02: HTTP 503",
     "APOD 2026-12-03: HTTP 503",
     "APOD 2026-12-04: HTTP 429",
     "APOD 2026-12-05: HTTP 429",
-    "APOD 2026-12-06: HTTP 429"
+    "APOD 2026-12-06: HTTP 429",
+    "APOD 2026-12-07: HTTP 429"
   ],
   "imageErrors": [
+    {
+      "url": "https://images-assets.nasa.gov/image/PIA21978/PIA21978~orig.jpg",
+      "error": "HTTP 403"
+    },
     {
       "url": "https://images-assets.nasa.gov/image/PIA22088/PIA22088~orig.jpg",
       "error": "HTTP 403"
     },
     {
       "url": "https://images-assets.nasa.gov/image/PIA26398/PIA26398~orig.jpg",
-      "error": "HTTP 403"
-    },
-    {
-      "url": "https://images-assets.nasa.gov/image/PIA21978/PIA21978~orig.jpg",
       "error": "HTTP 403"
     }
   ]
