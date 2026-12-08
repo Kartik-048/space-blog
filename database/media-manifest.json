@@ -2068,5 +2068,107 @@
     "bytes": 585231,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-07T08:30:52.546Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg?w=2048": {
+    "path": "/archive/579f66f77f5d03ec46c867c5a5d9c11a8667da597840b8d3f01e6ffe826488e3.jpg",
+    "bytes": 734835,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-08T02:15:56.186Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg?w=2048": {
+    "path": "/archive/331c7e04cec6ca071fec8f4c2634b4fb7900e00620afe81e554defa21bdb0e4f.jpg",
+    "bytes": 646008,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-08T02:15:56.205Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?w=1224": {
+    "path": "/archive/08f63c851cd320ecb76da742ca39547b6b065839ad3b12c2066dfa38b4852dd5.jpg",
+    "bytes": 253179,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-08T02:15:56.228Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?fit=clip": {
+    "path": "/archive/08f63c851cd320ecb76da742ca39547b6b065839ad3b12c2066dfa38b4852dd5.jpg",
+    "bytes": 253179,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-08T02:15:56.301Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=1536": {
+    "path": "/archive/238b3a1ee25ed05512b3f991ad38e03ed3e8d5098f74e8fa35a6fe547ff5ddf7.jpg",
+    "bytes": 689385,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-08T02:15:56.304Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8YEM6DKGDVYNZAXYC0F3DBX.jpg?w=1280": {
+    "path": "/archive/eb46bca090dbb3bb5feda7e60cccad243977ca8af494d3f5fdbe4d8fba03dceb.jpg",
+    "bytes": 235545,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-08T02:15:56.314Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8W9PMW9TZHR30WK044XPPQ3.jpg?w=1536": {
+    "path": "/archive/062dccb0bda5465344e80bd7c1901f98e6321bfb942c46a875e51c087625b713.jpg",
+    "bytes": 234195,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-08T02:15:56.336Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/08/roman-curious-universe-horizontal-hero-16-9.png": {
+    "path": "/archive/e7aa013ba7691d9364145ad21fd554dca3a3fa0386e7d1160b099ceb18dbda88.png",
+    "bytes": 7169338,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-08T02:15:56.357Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M9156ZBWMDGWC0AP3K21FE14.jpg?w=1536": {
+    "path": "/archive/68fb143a60a21093dc6d3bb9bd8bc9c94386bc825b2359ef590fdc2a1b786164.jpg",
+    "bytes": 491183,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-08T02:15:56.386Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?fit=clip&h=1024&w=1024": {
+    "path": "/archive/e4cd5e0a48ec8e968ceb823cca59f1adefb9382fa39fe230474e0276a1bd5e9a.jpg",
+    "bytes": 147309,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-08T02:15:56.387Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8QASRQ19V6D7AZ4B0ME18WQ.jpg?w=1536": {
+    "path": "/archive/6afedf9ba021931efbe1ede597f7d49a3bb9b9b9a8b0fb7607c0af5778bff042.jpg",
+    "bytes": 324323,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-08T02:15:56.401Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/blog-iss075e0266145.jpg?w=1365": {
+    "path": "/archive/28b4d78b27b58bfff4321943a84af073301400515950b9243178c40c04997266.jpg",
+    "bytes": 422698,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-08T02:15:56.408Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/science/first-images/orion-nebula/Roman%20Orion%20YT%20Thumb%201080.jpg?fit=clip": {
+    "path": "/archive/67cb3592a99f9139756442ccbeda4b56b976c4f6a34b9b625845faf834e6f5cf.jpg",
+    "bytes": 134568,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-08T02:15:56.438Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/science/first-images/beta-carinae/Roman-Coronagraph-YT-Thumb-1080.jpg?w=150": {
+    "path": "/archive/87d6eabfd21352d27a826476a58b7e8fea02c1e2bf95d470c89583529626af80.jpg",
+    "bytes": 3422,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-08T02:15:56.536Z"
+  },
+  "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001435/GSFC_20171208_Archive_e001435~large.jpg?crop=faces%2Cfocalpoint&fit=clip&h=1920&w=1920": {
+    "path": "/archive/0fb4c5ed54513e5cb8ff09a6a3e2a0133f763f64cd71064f3ceb92319bc88b55.jpg",
+    "bytes": 386390,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-08T02:15:56.547Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/ellemieke-van-kints-head-shot.png?w=768": {
+    "path": "/archive/62c9dd39647ba499cc031f4979d0fba4c2d4f606af14593bb086b83c3acb4eca.png",
+    "bytes": 463836,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-08T02:15:57.140Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/science/first-images/galactic-center/star-forming_region2.png?fit=clip&h=1914&w=2048": {
+    "path": "/archive/26c9e21adfccafcb0c8b6a83377ba92c6504ce50b0382588d58dca1d08dc128a.png",
+    "bytes": 6285969,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-08T02:15:57.152Z"
   }
 }
