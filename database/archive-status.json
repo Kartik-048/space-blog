@@ -1,21 +1,19 @@
 {
-  "completedAt": "2026-12-08T02:15:57.827Z",
-  "news": 224,
+  "completedAt": "2026-12-08T18:44:26.644Z",
+  "news": 247,
   "gallery": 94,
   "apods": 5,
-  "archivedImages": 362,
-  "downloaded": 17,
+  "archivedImages": 383,
+  "downloaded": 21,
   "pendingApodDates": 10,
   "errors": [
     "Skipped invalid entry from NASA News Release: Invalid URL",
     "Skipped invalid entry from NASA News Release: Invalid URL",
     "Skipped invalid entry from NASA Missions & Science: Invalid URL",
     "Skipped invalid entry from NASA Missions & Science: Invalid URL",
-    "Skipped invalid entry from NASA Science Directorate: Invalid URL",
-    "Skipped invalid entry from NASA Science Directorate: Invalid URL",
     "APOD 2026-11-27: HTTP 503",
     "APOD 2026-11-30: HTTP 503",
-    "APOD 2026-12-01: HTTP 503",
+    "APOD 2026-12-01: The operation was aborted due to timeout",
     "APOD 2026-12-02: HTTP 503",
     "APOD 2026-12-03: HTTP 503",
     "APOD 2026-12-04: HTTP 429",
@@ -26,16 +24,20 @@
   ],
   "imageErrors": [
     {
-      "url": "https://images-assets.nasa.gov/image/PIA26398/PIA26398~orig.jpg",
-      "error": "HTTP 403"
-    },
-    {
       "url": "https://images-assets.nasa.gov/image/PIA22088/PIA22088~orig.jpg",
       "error": "HTTP 403"
     },
     {
       "url": "https://images-assets.nasa.gov/image/PIA21978/PIA21978~orig.jpg",
       "error": "HTTP 403"
+    },
+    {
+      "url": "https://images-assets.nasa.gov/image/PIA26398/PIA26398~orig.jpg",
+      "error": "HTTP 403"
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg?w=2048",
+      "error": "HTTP 500"
     }
   ]
 }
