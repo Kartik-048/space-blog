@@ -2296,5 +2296,59 @@
     "bytes": 740699,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-08T18:44:21.846Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-italy-moon-base-signing-dec-8.jpg?w=2048": {
+    "path": "/archive/907933b7d60b79a6757e6c8f34253d1b41f6112745d36f3ab093412194dd97a3.jpg",
+    "bytes": 621411,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-09T11:39:37.304Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_sample_Montrose-Pass_Sol-1804_natural-colors.jpg?w=1920": {
+    "path": "/archive/dfd728bd652472eee826c6293d7a30f82ac4593c7e02757a6f03cb5a3bfc0e0f.jpg",
+    "bytes": 290739,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-09T11:39:37.309Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandfires_oli2_20261007.jpg": {
+    "path": "/archive/281c2c41c411e603ca67047d31185e6af3ec019d5d117e14fa2d75c762639605.jpg",
+    "bytes": 371680,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-09T11:39:37.310Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2024/09/iss071e608978.jpg?w=2048": {
+    "path": "/archive/6db940fb0ab8a33ee55be75fc3da970a0726f18396e6679e9605283622189a82.jpg",
+    "bytes": 170442,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-09T11:39:37.325Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/satellite-puzzler/2026_decemberpuzzler.jpg?w=1439": {
+    "path": "/archive/33ad1c59b782966c3174b1de3e685ab65328dfd8f22a9a53c0d731a9a423af0f.jpg",
+    "bytes": 319149,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-09T11:39:37.333Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/michael-khasin.jpg?w=768": {
+    "path": "/archive/42caa83e4edc877cd5fd5032e93691eb3301af8008003a72f01ac14e7a1df5ed.jpg",
+    "bytes": 644683,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-09T11:39:37.529Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=150": {
+    "path": "/archive/8c31a15a37d505d78189bb8b1e82cb2d7fee93bb3b7ffaa2f077d5dc29fa2154.jpg",
+    "bytes": 1934,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-09T11:39:37.561Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/professional-photo-stefan-schuet.jpg?w=768": {
+    "path": "/archive/d7dbaedb7fd6584252958ef3950c10309127d90b33a77655a4f09c7ac47d52c2.jpg",
+    "bytes": 231508,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-09T11:39:37.717Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/iss-blog-nasa-meatball.jpg?w=768": {
+    "path": "/archive/4dd9707b0016069a6cf4662435ecc181d974fad4cff579132aff252553ddd1fd.jpg",
+    "bytes": 32426,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-09T11:39:37.754Z"
   }
 }
