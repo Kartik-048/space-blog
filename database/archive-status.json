@@ -1,15 +1,14 @@
 {
-  "completedAt": "2026-12-10T03:17:57.377Z",
-  "news": 289,
+  "completedAt": "2026-12-10T23:02:39.872Z",
+  "news": 307,
   "gallery": 94,
   "apods": 5,
-  "archivedImages": 417,
-  "downloaded": 25,
+  "archivedImages": 436,
+  "downloaded": 19,
   "pendingApodDates": 12,
   "errors": [
-    "NASA News Release page 2: HTTP 429",
-    "APOD 2026-11-27: HTTP 503",
-    "APOD 2026-11-30: HTTP 503",
+    "APOD 2026-11-27: The operation was aborted due to timeout",
+    "APOD 2026-11-30: The operation was aborted due to timeout",
     "APOD 2026-12-01: HTTP 503",
     "APOD 2026-12-02: HTTP 503",
     "APOD 2026-12-03: HTTP 503",
@@ -22,26 +21,6 @@
     "APOD 2026-12-10: HTTP 429"
   ],
   "imageErrors": [
-    {
-      "url": "https://www.nasa.gov/wp-content/uploads/2019/07/26591251864_32dc900aa0_o.jpg?w=1536",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://www.nasa.gov/wp-content/uploads/2021/11/image1-mosby_detectors_0.jpg?w=1200",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://www.nasa.gov/wp-content/uploads/2026/08/54661327971-54336d1472-o.jpg?w=1536",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://www.nasa.gov/wp-content/uploads/2026/12/shortstack.jpg?w=2048",
-      "error": "HTTP 429"
-    },
-    {
-      "url": "https://www.nasa.gov/wp-content/uploads/2026/12/img-1100.jpeg?w=2048",
-      "error": "HTTP 429"
-    },
     {
       "url": "https://images-assets.nasa.gov/image/PIA26398/PIA26398~orig.jpg",
       "error": "HTTP 403"
