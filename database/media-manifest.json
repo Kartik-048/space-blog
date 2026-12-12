@@ -3520,5 +3520,743 @@
     "bytes": 935736,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-11T15:21:44.840Z"
+  },
+  "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-sandhoo-scaled.jpg?fit=1024%2C768&ssl=1": {
+    "path": "/archive/656c132a59812a2c6db19bac8f727732e5c83788d8321d8479c4cc79f391343f.jpg",
+    "bytes": 70618,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:54.849Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/10/art002e010032.jpg?w=2048": {
+    "path": "/archive/3a288515e2f75a2ebb92a830e7052047cc362de3cfbd231c7975b46971f8c29a.jpg",
+    "bytes": 501146,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:54.875Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/sharp-lab.jpg?w=2048": {
+    "path": "/archive/5be5dfc3aefbb21047d71e2e843a29cb849bb6c7a0f9b22b4448f1a55a435b43.jpg",
+    "bytes": 456817,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:54.920Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/05/promise-2.jpg?w=2048": {
+    "path": "/archive/0ed152c297b99f23c8220101f3386609b403a59126d3348e9127c2404f9a739f.jpg",
+    "bytes": 329265,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:54.933Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1590": {
+    "path": "/archive/15255fc98b483710800cb90ab28c28a58910402223c46d9b7f92c451aa08a657.jpg",
+    "bytes": 395961,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:54.986Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/11/mmoc-viper-sim.jpg?w=2048": {
+    "path": "/archive/109c098f1e77f31ca441768bbc5d64e3793bbfed7a7409e91d8d4881660df62b.jpg",
+    "bytes": 735442,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.163Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/aci-image-v3-8dec26a.png?w=1536": {
+    "path": "/archive/69152f2f59e024c825797dd031dbe39fff820419ad730fbf02af9eccb0572a1c.png",
+    "bytes": 896001,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-12T09:44:55.236Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/03/armadas-isamweb.jpeg?w=768": {
+    "path": "/archive/37f959808d75140da3aad99284407f6e25caff18c23e4ef7b11dcaeb5aa90f75.jpg",
+    "bytes": 99138,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.427Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/gg-headshot-2024.jpg?w=768": {
+    "path": "/archive/55fe6a15ef5f37e00c576f309f8078084f759a008b9f92c3d8f05fa41945016a.jpg",
+    "bytes": 90403,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.696Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg?w=1440": {
+    "path": "/archive/375874f92e5f9cc7fecc827978d632be8c424bb5e5e3440ff74dec040e2bb16d.jpg",
+    "bytes": 80103,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.707Z"
+  },
+  "https://images-assets.nasa.gov/image/iss075e0301359/iss075e0301359~large.jpg?w=1920": {
+    "path": "/archive/bfedc6cb7371ef58fb627c5cc397e97c9613beb0cafd10470ff7c52510174ef6.jpg",
+    "bytes": 341687,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.787Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2023/03/starling-swarm.webp?w=1000": {
+    "path": "/archive/5c1a05f646c97da3aacb4e231d49d24c4e59715e44f06a65ef8e067f0c84428a.jpg",
+    "bytes": 100095,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.792Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2023/03/619090main_avc_boeing_concept_original_4x3_full.jpg?w=1041": {
+    "path": "/archive/4820b5e2aa59f4f2d4c6228139e194e25113be39c5763e152cd7b2d0f3820566.jpg",
+    "bytes": 37885,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.805Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg?w=701": {
+    "path": "/archive/a7ddbe6276d4cbec661e718690baa80af053cad14287e3ff87187d74bb00ceb3.jpg",
+    "bytes": 40130,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.816Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg?w=600": {
+    "path": "/archive/889995deeedcf41f2e1915b448937ce7aaaeaeffd01df25086fe83f2efcbaebf.jpg",
+    "bytes": 46088,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.828Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/lrc-2019-b701-p-01778-1.jpg?w=333": {
+    "path": "/archive/f88f14595f140c8498842c22e9c916d9eb18c371789aea4cebebb2c077211f4d.jpg",
+    "bytes": 41575,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.838Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg?w=600": {
+    "path": "/archive/679827acdf927b7177b0cbb7b8434d9ffa030c6c80358a337450cc3bb11ddb20.jpg",
+    "bytes": 35441,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.839Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg?w=600": {
+    "path": "/archive/810a9768c0a9a526338cd93b54debf4d7e058c5fe8ea2a61effcf786a374ea14.jpg",
+    "bytes": 43826,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.848Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg?w=600": {
+    "path": "/archive/81b1505f07cadc394f9022421abafd0f5b3122c983c5a74100539b84b6f8976c.jpg",
+    "bytes": 23141,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.850Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-translations.jpg?w=600": {
+    "path": "/archive/76981804e2308ef46e57a73925da98e1f189674ded040c6c4f700aa167924a9e.jpg",
+    "bytes": 35221,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.859Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg?w=2048": {
+    "path": "/archive/ce1fa5472b5240ca4c8b5350a2fec948eb56180d8dc6f9745ec770a82ed204e9.jpg",
+    "bytes": 193485,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.860Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/Mars_Perseverance_%20Sol-2063_rear-left-hazcam_raw_cap.jpg?fit=clip&h=960&w=1280": {
+    "path": "/archive/7735112b037aec8f1371c283e7dc6bba3ce42ae7e762bf9220f7b8033ea03082.jpg",
+    "bytes": 217304,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.862Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/05/ailerons.jpg?w=2048": {
+    "path": "/archive/9b881a5fd7ef04ed169c497278026693a3a0668d364f716e511fdce59cb8395f.jpg",
+    "bytes": 162176,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.872Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/05/airplane-parts-winglets.jpg?w=2048": {
+    "path": "/archive/82858b3bdb6caeefbb296806c68924a9eda394c12406953948c05f8b2b6eee7d.jpg",
+    "bytes": 168929,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.873Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/02/airplane-parts-fuselage.jpg?w=2048": {
+    "path": "/archive/be7a6fe3b949c75d2b1c75eb5fbeb83bf3b5689193f2252be87ecc117d697462.jpg",
+    "bytes": 127061,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.876Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/what-is-lift.jpg?w=2048": {
+    "path": "/archive/148de3748930187bf7abb20404fea8a59a40fa919716d137799868585fd39c60.jpg",
+    "bytes": 167287,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.884Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/what-is-weight.jpg?w=2048": {
+    "path": "/archive/10745403f8234959c2cb6a3a98802dcad96af271cc71664aac599d8572e41c1d.jpg",
+    "bytes": 163009,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.885Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/what-is-drag.jpg?w=2048": {
+    "path": "/archive/a63ff1c85633f3a122a9d017aacce256b10abc1c0e86d4784b0b3490f2623006.jpg",
+    "bytes": 129066,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.887Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/lift-to-drag-ratio.jpg?w=1402": {
+    "path": "/archive/678ee2f09d71c09d2a130da3d15a528757119dd00406aae7825d2c9fca18c90e.jpg",
+    "bytes": 110504,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.896Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/trim.jpg?w=702": {
+    "path": "/archive/dbd829010d36eef42e7a853372a42b0e1ae60e99b40063349979f27e637afdaf.jpg",
+    "bytes": 56346,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.897Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/what-is-thrust.jpg?w=2048": {
+    "path": "/archive/c0deb4742972f037dc13b47efc07427fe56a23474ca0d2f3ef9951a111e95aab.jpg",
+    "bytes": 173388,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.901Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/momntm.jpg?w=704": {
+    "path": "/archive/f2c0a18b99d78ca9ff51a1d7d032120012143213ca5488cd4d0c8703bdbe2c27.jpg",
+    "bytes": 73746,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.907Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/thrsteq.jpg?w=702": {
+    "path": "/archive/43aed7051f148bc77cf118d42ae44886da9164256991e81c93cd8c816516a8b4.jpg",
+    "bytes": 55391,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.908Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/02/weight2.jpg?w=702": {
+    "path": "/archive/6faa88448ab4c2043d0a0fe429aa64667e9287defcb09ed7b06c21ac7e5ccc1c.jpg",
+    "bytes": 58158,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.912Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/bernnew.jpg?w=701": {
+    "path": "/archive/7e4b7f71b6f90ae32a7a8c07f47f65a98e507338bcd518424b06c542c70aacd7.jpg",
+    "bytes": 89185,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.921Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/shed.jpg?w=702": {
+    "path": "/archive/fe8dc0bab9a7617bb64c906e32b0985711b4d4895ecddfb14cd37c70c925a2df.jpg",
+    "bytes": 25888,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.922Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/02/aircraft-center-of-gravity.png?w=1408": {
+    "path": "/archive/2e20de71bb4def542a8634863c204d2536a7b654b111a41f99e6ff8c0108cc11.png",
+    "bytes": 192454,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-12T09:44:55.923Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/wrong3-e1757465353734-600x378-1.gif?w=600": {
+    "path": "/archive/f8beb7f7be6d4afea9bb1a3098b9e665336b5d33a62d9487e957e1f934f92e57.gif",
+    "bytes": 21003,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:55.931Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/downwash.jpg?w=701": {
+    "path": "/archive/77dfd44a131f5f3f47439afba702574303e8a033e4fa38afd4b294b38a64715c.jpg",
+    "bytes": 76081,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.933Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/factors.jpg?w=702": {
+    "path": "/archive/339f009aab3a60c6ad116b8e009140682523e555e3bf7aac9e068731f2fcc818.jpg",
+    "bytes": 61114,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.936Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/factord.jpg?w=703": {
+    "path": "/archive/b3b20ec7f1d91a2a9c46ab0c1cf3d1b7e5028accd6121ae1c2aaf1bd1c9ab542.jpg",
+    "bytes": 47635,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.942Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/sized.jpg?w=702": {
+    "path": "/archive/721e69548540b0b26965e830e49c42a07358eff4a5b82e59aee3091b44f9f4c3.jpg",
+    "bytes": 48615,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.944Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/inclind.jpg?w=703": {
+    "path": "/archive/f64138811aa0348165be5ae4d9730519022a8bae0bf6ab518840c12d2df6b462.jpg",
+    "bytes": 67684,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.946Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/induced.jpg?w=714": {
+    "path": "/archive/599d5688ad9b3b2dd441d75c6287e73f8a2c365a35bf47773581273e88fcb1dc.jpg",
+    "bytes": 57142,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.954Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/glider-2.jpg?w=714": {
+    "path": "/archive/58e1f14fbd4ab7a0c0a0181111584088886ccc73383f85e68af24b08f5cc2759.jpg",
+    "bytes": 50645,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.956Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/pplanes.gif?w=646": {
+    "path": "/archive/b080629226f32beda1187a5f60444b024c3901be97634f72571ffbb58bbe2204.gif",
+    "bytes": 242745,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:55.959Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg?w=300": {
+    "path": "/archive/2e2ef65beaf796a070ef5b5204f58fb4efb53a564291ae7f76621eaaf9f6f685.jpg",
+    "bytes": 6426,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.963Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/glidshuttle-600x359-1.jpg?w=600": {
+    "path": "/archive/b81179fd6f9e123ec9b6f246ca723397e1ca38a30eb512c1119c853a4b70d81d.jpg",
+    "bytes": 23638,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.968Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/glidvec.jpg?w=702": {
+    "path": "/archive/267ec78c99b7b9a3e439b14904e5221fd602794c47bfebf4c8f1b4e250e53d7b.jpg",
+    "bytes": 47155,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.970Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/glidprob.jpg?w=702": {
+    "path": "/archive/acd974884a33e0a5f2ab7bdd8ab805bbc5fe4e23ba9bb675e71ec5a25870a53b.jpg",
+    "bytes": 50696,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.975Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2007/10/edu_srch_foilsim_0.png?w=1041": {
+    "path": "/archive/ac3a0a4fc3ca076634636c057cfc21294ed1933ffd3a570c6fd51b1aaeca0a6d.png",
+    "bytes": 170349,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-12T09:44:55.983Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/05/flaps-and-slats-bga.jpg?w=2048": {
+    "path": "/archive/12683e24339d942e73ae9e6239bb901c95ed7128bc31caebee6aaeb472744f16.jpg",
+    "bytes": 126224,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.987Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/03/lift2-600x383-1.jpg?w=600": {
+    "path": "/archive/5e2af75bbfaf77b87fc57bd6d20e19f0b072beefb440bdb9154dd4f895d953f5.jpg",
+    "bytes": 21729,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.993Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/03/incline-600x382-1.jpg?w=600": {
+    "path": "/archive/939a7552f982d9cd00e691a08a71c3991427d7547ae4abebe142ab7921dabc2a.jpg",
+    "bytes": 38412,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:55.999Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/03/wrong1.jpg?w=701": {
+    "path": "/archive/1bf7f76a40a76829b006ebce84887ec197ab236282614b6cb91497602a10cba4.jpg",
+    "bytes": 71496,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.006Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/conformal-mapping.png?w=709": {
+    "path": "/archive/00fb2b5df39032449eca1c528b855983577d0d1b776f6c0edfff4c44c6b35ae8.png",
+    "bytes": 13569,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-12T09:44:56.009Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/03/wrong2-600x383-1.jpg?w=600": {
+    "path": "/archive/b5c07544fb65751044d81e8e7c77eeb71c740674ef99f22c64d4618e2995b3c4.jpg",
+    "bytes": 19471,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.020Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/03/effect-size-lift.jpg?w=703": {
+    "path": "/archive/b73dcf0adae463168e9405b49425acc4739b254d6b9d6eeb4e7b9cc4948c2ee3.jpg",
+    "bytes": 53643,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.027Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/bga-elv-1-600x370-1.jpg?w=600": {
+    "path": "/archive/4710cff637071c2a74f32a16043430c5bf281390f0c41aa386b1c88be486ae8c.jpg",
+    "bytes": 27203,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.031Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/03/shape-1.jpg?w=702": {
+    "path": "/archive/0f84037f4295b4518dafc611f53ded4574c0f95b03b3e32fe56b0795b3d2a1ce.jpg",
+    "bytes": 50617,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.039Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/05/spoilers3.jpg?w=2048": {
+    "path": "/archive/502f4fe2030d47cb17318dbb16342b0868c536a534b95f2845d70d9446c42742.jpg",
+    "bytes": 150920,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.046Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/03/stablator-600x381-1.jpg?w=600": {
+    "path": "/archive/826b5f3abc15467f9de87d5f12ff6ae37b12263814dc16cfce19b94ac8664174.jpg",
+    "bytes": 23518,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.058Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/03/rudder.jpg?w=2048": {
+    "path": "/archive/f223aaf92548a7647552f7cd4ac5ed7668b3006a3f874093b2915564dc33004a.jpg",
+    "bytes": 119646,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.070Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/beach.jpg?w=708": {
+    "path": "/archive/a15763472875aa2e63e9bc8097aabf35f2e6b9a0edccc34a950729b7fc32addc.jpg",
+    "bytes": 84046,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.083Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/cyl-600x383-1.jpg?w=600": {
+    "path": "/archive/348e492d8aa5f081f9e1d6e7ee5e369dc50e94d282ca6e6b0324b4b5ea2a3855.jpg",
+    "bytes": 55619,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.094Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2013/06/engine_large-1.jpg?w=1280": {
+    "path": "/archive/46dbc69c1455351f9bad277000b41b50a39d02e8198ba3dfa1d62835961b8cfc.jpg",
+    "bytes": 108978,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.106Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/04/screenshot-2026-04-01-18-36-09.png?w=1920": {
+    "path": "/archive/3ca2d78297e85b8853fb7f69ad903c5fa9214393ad256bbb618adaf3b2b1f3a2.png",
+    "bytes": 1422240,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-12T09:44:56.136Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/09/art002e009287orig-2.jpg?w=2048": {
+    "path": "/archive/7c4a0328ab2ce3ea288eba26f6ba80a12b2d4e5f7be86e56e34b19355fb866b4.jpg",
+    "bytes": 267954,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.143Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2023/03/329442main_E55-2078_full.jpg?w=1041": {
+    "path": "/archive/2681b8d51f1267777ffcfddafa491d06c2118385f0b2a8c06f52c19223721a18.jpg",
+    "bytes": 63021,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.147Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2025/08/bga-general-thrust-equation.gif?w=600": {
+    "path": "/archive/0c76db34ca245927659ee862e503f0781cb1203cc8848576c876581ec192f3e9.gif",
+    "bytes": 19536,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.155Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/turbfan-600x453-1.gif?w=600": {
+    "path": "/archive/9bdeaeb3e4188dad9d4bde47c96b4d83793f28174acf37778fe7276fae0f439d.gif",
+    "bytes": 31198,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.160Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/turboprob-600x452-1.gif?w=600": {
+    "path": "/archive/e988077d5d9393669ed2384e45368fd1a01ee66c0ca274b9c0ad88ad20cc59dd.gif",
+    "bytes": 31630,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.167Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/turbine-types-e1751399394700-600x380-1.gif?w=600": {
+    "path": "/archive/c0554d4e46b2498b1aac2456d7776036d3da2536441be79117a246050afbe7b2.gif",
+    "bytes": 45520,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.173Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/turbojet-engine-flow.gif?w=448": {
+    "path": "/archive/941b6551adf96afbd0d4b9ceaaf606eba41ba48ff8f75195f5309f17260d8502.gif",
+    "bytes": 174902,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.180Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/turbofan-engine-flow.gif?w=471": {
+    "path": "/archive/6837531e3fade80f2045b959ff4e4a84feb6ca9aec2d27125267d5d5880e0848.gif",
+    "bytes": 224443,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.188Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/turboprop-engine-flow.gif?w=482": {
+    "path": "/archive/dcce543c68f2646a427bf9d921b1913133672dccb54b91dcda64dc2117b03002.gif",
+    "bytes": 189542,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.194Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/turbparts-e1784321042284.gif?w=709": {
+    "path": "/archive/59222470d0be1d548daafda1c1526e4d6645ee2cb3aea0e08f245e150b72b18c.gif",
+    "bytes": 106299,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.200Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/compressor-600x452-1.gif?w=600": {
+    "path": "/archive/cb7e4898311d0b2d986f774ba374140329004915797bc4da723ba296c37529fc.gif",
+    "bytes": 76572,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.205Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/caxial-600x450-1.gif?w=600": {
+    "path": "/archive/2a52a71ba1f729f78e8fa74a1545be526b481596ac0676440f041302c6e9f01f.gif",
+    "bytes": 65707,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.213Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/centrifugalcompressor-600x450-1.gif?w=600": {
+    "path": "/archive/f7f76710f2ce55a0228d9d5f263ee6712fc4134e13511afa0251eef440ecfaf4.gif",
+    "bytes": 52860,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.217Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/powerturbine-600x451-1-e1784321579900.gif?w=600": {
+    "path": "/archive/49a0dc7ad375d30dfed7fde605d8dc67154b8636d825580459e37be523f7c42a.gif",
+    "bytes": 80993,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.225Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/turbdraw.gif?w=710": {
+    "path": "/archive/4dfcba15bb2263a09d9d9472066d8913d68339968afe5606285f2c0ad3de1cfc.gif",
+    "bytes": 28909,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.229Z"
+  },
+  "https://images-assets.nasa.gov/image/E-4123/E-4123~large.jpg?w=1920": {
+    "path": "/archive/1d0502d5c5e0556bf97888e6330715f0aa5d9c34a5d982307fa1d3c77cfcee5a.jpg",
+    "bytes": 355411,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.234Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/thsum.gif?w=709": {
+    "path": "/archive/ce1a98c1b1cee115d5bc4c4efba044a1c599bd69c45bf4799714b4d508204cfd.gif",
+    "bytes": 8669,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.236Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/epr.gif?w=708": {
+    "path": "/archive/31c88e4073975269a6243a64beba063628891096d47414e542520f378a1826a9.gif",
+    "bytes": 31052,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.240Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/etr.gif?w=710": {
+    "path": "/archive/f0dc6848f8d965a4bb6b32973ab9e974024b89d1f191fe681ec2595c3fcb9a04.gif",
+    "bytes": 31661,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.247Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/ctmatch.gif?w=709": {
+    "path": "/archive/df4702babfe33afd20f9445bfbf054af859601d2805e4d6bfb648e807a3a206f.gif",
+    "bytes": 9985,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.247Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/specific-thrust-diagram-e1751399493807-600x383-1.gif?w=600": {
+    "path": "/archive/d3a1563e9d0487bd1a3274861d5cf65e8de404c80a7cab085fae5c6139fd70eb.gif",
+    "bytes": 17596,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.252Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/fuel-mass-flow-rate-e1751399516690-600x383-1.gif?w=600": {
+    "path": "/archive/9dda06fc58e64d9deb0dc9078f211565a144fc88ac19abd251e7651020a53e9f.gif",
+    "bytes": 23597,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.257Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/specific-fuel-consumption-600x450-1.gif?w=600": {
+    "path": "/archive/29130e97ba8534d5ba10c1003fe3ba1b483f8e769ca25a1cccfafd8533023950.gif",
+    "bytes": 22274,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.258Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/engine-weight-model-diagram-e1751399542684-600x385-1.gif?w=600": {
+    "path": "/archive/0d84e08fa432cfd55dbfdc3f95db1c060a0fb49fe637034334cac786d3b2a6b7.gif",
+    "bytes": 33255,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.264Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/img-0744-600x492-1.jpg?w=600": {
+    "path": "/archive/3cb32ac12bf54eb46a8444aae28e2730360bc60b477bc66e6f77219367d2d585.jpg",
+    "bytes": 33662,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.270Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/lowsub-600x452-1.gif?w=600": {
+    "path": "/archive/fc292336c668a91bb67c8ee0af09c4c2c452cbaf72863aa8ebc03f7a7f9da1e0.gif",
+    "bytes": 53176,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.271Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/img-0748-600x492-1.jpg?w=600": {
+    "path": "/archive/c492ed9aaa90e9cb79c1bd7ac7274d21b60758f19ab8e0423cd1d8f29652ecd0.jpg",
+    "bytes": 55842,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.276Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/05/exthrst-600x381-1.jpg?w=600": {
+    "path": "/archive/2130e8da6ffe440c69b13c48dffd54695287f29c484881618c3c54fdcbbeeca6.jpg",
+    "bytes": 20623,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.282Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/vecthrst.jpg?w=704": {
+    "path": "/archive/c2fa529a156081a87617f6f80d595aeb5bc98f6a6f484054fdf75c79c3ce6bed.jpg",
+    "bytes": 43998,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.288Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/05/thrust-weight-ratio.jpg?w=703": {
+    "path": "/archive/4a75f5b7ed78ac8ae9b4e444288b79eb7c44231357ddd1534d192fb3da0244fc.jpg",
+    "bytes": 48208,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.293Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/climb.jpg?w=702": {
+    "path": "/archive/b3b38d5ef4029f702ff3d6a9ec3fb753976e8d465e1a37defdb71d8b7350021f.jpg",
+    "bytes": 60430,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.299Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/cruise.jpg?w=704": {
+    "path": "/archive/0422aa7ba3eca1dd3b897d2b66643fc9c078b4900f39b64f148e38d3a8b2175c.jpg",
+    "bytes": 39864,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.306Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2025/07/range-600x380-1.jpg?w=600": {
+    "path": "/archive/d91cdf8a9f3cb335a549a0af333e463f8cf419c0e5abdfdaf22f34c8180d1892.jpg",
+    "bytes": 45155,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.310Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2025/07/ftime-600x382-1.jpg?w=600": {
+    "path": "/archive/9724d53c805a0d453db6b4ef08e2f71b5cea9813dbc9047d79937f0a82a2bb8e.jpg",
+    "bytes": 48444,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.318Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2025/07/sumran-600x380-1.jpg?w=600": {
+    "path": "/archive/838901ab66d1c09b75500b1c32d27d8264b2bc977aadfb0b4cbd0211be7b4ef3.jpg",
+    "bytes": 30118,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.321Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/07/engstage-600x450-1.gif?w=600": {
+    "path": "/archive/70dac859454ead6eb579e8eb44f897d43596e35fcfde32e5cae647509112f92a.gif",
+    "bytes": 58246,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.332Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/eng2-1.gif?w=646": {
+    "path": "/archive/222c8013b921def837e1efa29b61f3fd5854450ce5af40046bc1ee5c296b74c5.gif",
+    "bytes": 2946976,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.344Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/07/propeller-analysis-600x450-1.gif?w=600": {
+    "path": "/archive/da5651fa4df6768496463cebc795fccad204f93735454b7167ac6906f38a097d.gif",
+    "bytes": 15395,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.344Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/07/turbine-thermodynamics-600x449-1.gif?w=600": {
+    "path": "/archive/461bb5a282e6ff117129e160f9554412a7191aac26695a59218a640d82496b13.gif",
+    "bytes": 21442,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.355Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/07/area.gif?w=709": {
+    "path": "/archive/d6e35d783152dfaa8c4425e08d5b27365dda6a6b2b1347a957eaf38eb63ddea4.gif",
+    "bytes": 10403,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.356Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/07/volume.gif?w=708": {
+    "path": "/archive/679241ff2eefb41b1945a0dc7a7839598fe1215360f6366a8826bef92e9e105b.gif",
+    "bytes": 23943,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.366Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/07/vectors.jpg?w=720": {
+    "path": "/archive/ac4a6c8841e1271058861101d87d379203e7246f60b2c1579261cf5d2b94e216.jpg",
+    "bytes": 43993,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.367Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/07/vectcomp.gif?w=708": {
+    "path": "/archive/69ec96e11b7221fcac4965e1ddae7f23a75dabf0211b5d22fb3dcf1fa26e271a.gif",
+    "bytes": 9003,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.378Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/07/aero.gif?w=195": {
+    "path": "/archive/9ed0ed3495c3c42571822aed268b7071aaf620ab99aeb8835f337a29d71e7955.gif",
+    "bytes": 3901,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.378Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2020/09/acousticdampeninglarge.jpg?w=1041": {
+    "path": "/archive/d53861c80a0c6774012d6f4b9eeb9160f9036d100a81311587870438fdcef628.jpg",
+    "bytes": 173234,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.390Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2025/11/hypersonics-resize.png?w=1225": {
+    "path": "/archive/aa44c35dbf6451edd0a95ff06a5fe751bc276a6b18fd6499c068a1945420b1de.png",
+    "bytes": 219928,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-12T09:44:56.393Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/07/inleth.jpg?w=702": {
+    "path": "/archive/5f22988f5326e62b552c4fe25c8dbc44cbc633d7f399a4f4250ac25aabc6d89c.jpg",
+    "bytes": 71332,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.402Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/burner-600x382-1.jpg?w=600": {
+    "path": "/archive/5625f4a0b57dad2e1531711e9661c9d0fd1ce138a09e98dc7f302e0b276d2df9.jpg",
+    "bytes": 33764,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.404Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/07/burnth.jpg?w=702": {
+    "path": "/archive/a81dd829ae36e84a27c4c5410ad59e8c90022cb14c1032b661f60a89fdf21e6a.jpg",
+    "bytes": 67350,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.414Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/nozzle-1-600x383-1.jpg?w=600": {
+    "path": "/archive/c7cce9e34ab5845ef12b0d27192ee3395d0be68ce99badb374aa4a7280bd21d2.jpg",
+    "bytes": 32026,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.416Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/07/stagtmp.gif?w=709": {
+    "path": "/archive/c4cd525b7f8d63de444f03d08aed79533ca6b51edfeba39e0519ee220e61493e.gif",
+    "bytes": 36274,
+    "contentType": "image/gif",
+    "archivedAt": "2026-12-12T09:44:56.425Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/wind-tunnel-cover.jpg?w=2048": {
+    "path": "/archive/7cc1105cb71537ebca02a720ec2abe692621dd47a8481efb0ea206463f8ddf2a.jpg",
+    "bytes": 208591,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.431Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-24-114525.png?w=891": {
+    "path": "/archive/bbffe3ce80b7c3b5c9763036ca8df9308a521611bc108d84d3ad0bdbf8e7dabb.png",
+    "bytes": 130253,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-12T09:44:56.439Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/09/mach-number-interactive.png?w=603": {
+    "path": "/archive/54e5c030b0b7df1d2ea02eb752d2cc28d362654e158b8e3c04f14c910e051472.png",
+    "bytes": 17262,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-12T09:44:56.443Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/kelley-hashemi-headshot.jpg?w=768": {
+    "path": "/archive/f57abc292fdfd07a675556ce6e939079c304b374089ab205f1319dcc12900993.jpg",
+    "bytes": 39996,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.503Z"
+  },
+  "https://images-assets.nasa.gov/image/AFRC2024-0101-12/AFRC2024-0101-12~large.jpg?crop=faces%2Cfocalpoint&fit=clip&h=1280&w=1920": {
+    "path": "/archive/fb2ab038b6464928ac3d81e2807bdefe66c45ab303fae411cf504a5c659bfc95.jpg",
+    "bytes": 214102,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-12T09:44:56.535Z"
   }
 }
