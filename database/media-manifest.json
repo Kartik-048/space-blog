@@ -4258,5 +4258,11 @@
     "bytes": 214102,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-12T09:44:56.535Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/01/iss-blog-nasa-meatball.jpg?w=2048": {
+    "path": "/archive/00cc3198b41a07067111149ba1408714445a4137da964a3d6837c9adc695ed65.jpg",
+    "bytes": 85823,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-13T04:40:25.053Z"
   }
 }
