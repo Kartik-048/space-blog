@@ -4264,5 +4264,17 @@
     "bytes": 85823,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-13T04:40:25.053Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg?w=2048": {
+    "path": "/archive/59ae9267bd42c1ad19a8c0e70af55cee69b79b3600c8ef450ad12842e32d9964.jpg",
+    "bytes": 425705,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-13T21:56:06.154Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg?w=1242": {
+    "path": "/archive/c29d90679620e568eb35efbb2ae32657641553ead025dec5943b629c9a122357.jpg",
+    "bytes": 361297,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-13T21:56:06.206Z"
   }
 }
