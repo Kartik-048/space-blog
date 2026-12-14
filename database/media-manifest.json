@@ -4276,5 +4276,17 @@
     "bytes": 361297,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-13T21:56:06.206Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california%E2%80%99s-coastal-waters/marineheatwave_mur_20261209.jpg?w=1439": {
+    "path": "/archive/011b60cc4666113158eb68c59d89be9addc4d03e988575293f4a6e1b60a4d61b.jpg",
+    "bytes": 285404,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-14T14:26:40.689Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg": {
+    "path": "/archive/36c76052e91282bd3979ae9ed349f3a81fb9b49cabfb4aeacee4d4c4c93d980a.jpg",
+    "bytes": 332733,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-14T14:26:40.691Z"
   }
 }
