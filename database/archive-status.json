@@ -1,16 +1,15 @@
 {
-  "completedAt": "2026-12-15T14:07:43.216Z",
-  "news": 627,
+  "completedAt": "2026-12-16T08:43:37.182Z",
+  "news": 642,
   "gallery": 94,
   "apods": 5,
-  "archivedImages": 735,
-  "downloaded": 20,
-  "pendingApodDates": 17,
+  "archivedImages": 749,
+  "downloaded": 14,
+  "pendingApodDates": 18,
   "errors": [
     "Skipped invalid entry from NASA Science Directorate: Invalid URL",
-    "Skipped invalid entry from NASA Science Directorate: Invalid URL",
-    "APOD 2026-11-27: HTTP 503",
-    "APOD 2026-11-30: HTTP 503",
+    "APOD 2026-11-27: The operation was aborted due to timeout",
+    "APOD 2026-11-30: The operation was aborted due to timeout",
     "APOD 2026-12-01: HTTP 503",
     "APOD 2026-12-02: The operation was aborted due to timeout",
     "APOD 2026-12-03: HTTP 503",
@@ -25,7 +24,8 @@
     "APOD 2026-12-12: HTTP 429",
     "APOD 2026-12-13: HTTP 429",
     "APOD 2026-12-14: HTTP 429",
-    "APOD 2026-12-15: HTTP 429"
+    "APOD 2026-12-15: HTTP 429",
+    "APOD 2026-12-16: HTTP 429"
   ],
   "imageErrors": [
     {
