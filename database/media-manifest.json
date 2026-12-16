@@ -4492,5 +4492,137 @@
     "bytes": 2543595,
     "contentType": "image/png",
     "archivedAt": "2026-12-16T08:43:34.904Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/eric-schell.jpg?w=450": {
+    "path": "/archive/1ac75651d4f2757390b4c449517f192f0c8a7c4f12d8a5507b64fd522b240924.jpg",
+    "bytes": 41289,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-16T21:13:41.735Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2025/08/tabisa-kalisa.jpg?w=400": {
+    "path": "/archive/d047c256b18c415453d8ee218f744551997ce6740e2ae486a2f261e1821becf9.jpg",
+    "bytes": 39750,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-16T21:13:41.755Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/fornax-a-crop.jpg?w=2048": {
+    "path": "/archive/c375586450b53de3e0308c68aa58ab6b3babc89d7d3090fdb303e492158cb3c9.jpg",
+    "bytes": 630232,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-16T21:13:41.764Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/09/kristina-parmenter.jpg?w=400": {
+    "path": "/archive/869e5ac6c3e44e556ec7526535b9a1d983632f73fbedd7a12d7a61d4646c9cd9.jpg",
+    "bytes": 29696,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-16T21:13:41.804Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/06/sr-1-freedom-11-6-2026.png?w=300": {
+    "path": "/archive/b43ca48c286aaf0dfa12d2f99057e4385020d138f99f38a3c4b7b039fdf946af.png",
+    "bytes": 26441,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-16T21:13:41.808Z"
+  },
+  "https://images-assets.nasa.gov/image/iss072e487911/iss072e487911~large.jpg?w=1920": {
+    "path": "/archive/2a642216f1886881398813608e479a9d414c4de62e63e83d0adad0dd83e7392f.jpg",
+    "bytes": 337714,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-16T21:13:41.895Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg?w=150": {
+    "path": "/archive/17a47387c56dfe82ff060249615be2cd011e79ba865912ca8424a3b8d4dd9d53.jpg",
+    "bytes": 1896,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-16T21:13:41.909Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/fd-22-art001e002199large.jpg?w=1024": {
+    "path": "/archive/7c190718c88361afc924bc2753fb54c9d1401c88990eb9d3f6a78a42ca85135f.jpg",
+    "bytes": 77930,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-16T21:13:42.156Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/carina-crop.jpg?w=2048": {
+    "path": "/archive/bb25071bcc6684a937ef012c0cb7dd8d4116f8f031cefe884574baa6a1d6f544.jpg",
+    "bytes": 855114,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-16T21:13:42.231Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?fit=clip&h=1246&w=2048": {
+    "path": "/archive/72f7d6f6c498aee8f30a0c172836bedc481c48f92f7aef01eb2eeafed68ceca9.png",
+    "bytes": 4787354,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-16T21:13:42.700Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2023/03/166616main_image_feature_733_ys_full.jpg?w=1024": {
+    "path": "/archive/4e9f057628cd6edbc85ea63863d1ce198fb1997069841db19734faae60e72820.jpg",
+    "bytes": 73769,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-16T21:13:42.833Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png?w=2048": {
+    "path": "/archive/85656b07f471c2127e1c07a92c8caab14ad11a6e01c4538dcb20ed9b0d7fa5e6.png",
+    "bytes": 1667298,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-16T21:13:42.861Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/05/e2b-pia26775-surface-color-m4kzus7e.png?w=1547": {
+    "path": "/archive/05256fecb0810a0d7f2084b686c6d18aebcc190f6fd38350c2252088a8184e3c.png",
+    "bytes": 3678640,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-16T21:13:43.518Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_DoubleExposure_2.png?w=2048": {
+    "path": "/archive/750f0198d957833589d5cb933bcdf1def39e3f70f209b2dd49943a2381df7c4e.png",
+    "bytes": 715789,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-16T21:13:43.529Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jbs01-0005-rotated.jpg?w=768": {
+    "path": "/archive/74a26a1f544e4ea3515ebe6a129bf95b37114881c39184d927d3a50091129b73.jpg",
+    "bytes": 109316,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-16T21:13:44.451Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2025/01/55487966583-e92fd12ce2-o-1.jpg?w=2048": {
+    "path": "/archive/1999b16ccf066e153a58ea14079cdf647700071da49182b6d3db352e9ba8e339.jpg",
+    "bytes": 381885,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-16T21:13:44.477Z"
+  },
+  "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/04/seagate-1.png?fit=414%2C414&ssl=1": {
+    "path": "/archive/6cd87cc13b46cc8f2180ae9ab2405e98d541859ab11c8b554c917d48e0ce11c4.png",
+    "bytes": 11147,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-16T21:13:44.479Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/s26-015-micah-jones.jpg?w=2048": {
+    "path": "/archive/087de32c766df851d76c82a9de352c2d37964e2fbbacde5dafc71ad3e3cef6ed.jpg",
+    "bytes": 470612,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-16T21:13:44.485Z"
+  },
+  "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/PodcastEp107-AstronautPanel-16x9-Hero.jpg?fit=1024%2C576&ssl=1": {
+    "path": "/archive/90c3df4a39d54c1cc74942dacfa2209ecbdba3730dba3cdd50d69d5db121fc22.jpg",
+    "bytes": 107849,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-16T21:13:44.498Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.jpg?w=512": {
+    "path": "/archive/abb7cdd6b8d5ef27cb41f0585c8333e42ae8ac601305259045d6b9c73a802e99.jpg",
+    "bytes": 12225,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-16T21:13:44.590Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/skyfall/Rotor.png?fit=clip&h=2048&w=2048": {
+    "path": "/archive/cbfe0103840b53acb9f51c4f04b2a3dd0a3f8952c172dd332f9e350d3136662d.png",
+    "bytes": 5091046,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-16T21:13:45.206Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/11/screenshot-2026-11-20-at-11-57-30-am.png?w=2048": {
+    "path": "/archive/dad27a2b0459a710644ba4a8cfbfb327ccc029309f916e8be11c63886e4bc305.png",
+    "bytes": 825850,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-16T21:13:45.526Z"
   }
 }
