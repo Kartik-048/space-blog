@@ -4624,5 +4624,53 @@
     "bytes": 825850,
     "contentType": "image/png",
     "archivedAt": "2026-12-16T21:13:45.526Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafirstlast_tmo_20000224.jpg": {
+    "path": "/archive/cd4c7eca46b201c3bb4754cd96e746704c4bd0b84cb2fa2d083d46389fb151da.jpg",
+    "bytes": 388501,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-17T06:04:25.138Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/brian-kempa-headshot-e1796323241575.jpeg?w=487": {
+    "path": "/archive/e435a506cef1a16caea504f393922922c8c07ec52371a02c09a137251a0eda01.jpg",
+    "bytes": 30747,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-17T06:04:25.211Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/john-lawson.jpg?w=398": {
+    "path": "/archive/6a5c640ef726f459d6d7e5092c710cf2a4b6e082700b874ce84a2687bb9272c4.jpg",
+    "bytes": 29266,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-17T06:04:25.212Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=2048": {
+    "path": "/archive/ce18582e6f7c941f0c0798dbed4e05a456c0bd0b4a53fef1cc562ecb37a5033d.jpg",
+    "bytes": 837802,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-17T06:04:25.226Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=2048": {
+    "path": "/archive/72f7d6f6c498aee8f30a0c172836bedc481c48f92f7aef01eb2eeafed68ceca9.png",
+    "bytes": 4787354,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-17T06:04:25.295Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg?w=2048": {
+    "path": "/archive/193127f10e1c1b877d25b6814b609203a2e9004ed4578bb13f13208f3ccb53ba.jpg",
+    "bytes": 506961,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-17T06:04:25.328Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-0268-05.jpg?w=2048": {
+    "path": "/archive/0f3adfc1af7b932fe4307bd797a66e454fdf16ef8c4723bafd780220fc0a8c28.jpg",
+    "bytes": 320837,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-17T06:04:25.338Z"
+  },
+  "https://images-assets.nasa.gov/image/art002e009288/art002e009288~large.jpg?w=1920": {
+    "path": "/archive/6c90550f1878311a9960286c9d4b62c881022e2f76ba9b69892ca5d432658082.jpg",
+    "bytes": 126521,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-17T06:04:25.460Z"
   }
 }
