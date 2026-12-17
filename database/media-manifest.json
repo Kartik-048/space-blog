@@ -4672,5 +4672,77 @@
     "bytes": 126521,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-17T06:04:25.460Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/divya-gopinath.jpg?w=400": {
+    "path": "/archive/acf1d8e2640fea023163071123e32cb6f2272cf382e228d6367783a17152504f.jpg",
+    "bytes": 26372,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-17T22:15:04.387Z"
+  },
+  "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-podcast-tomorrow-io-2000-1500.jpg?fit=1024%2C768&ssl=1": {
+    "path": "/archive/e79bf1d1264dafcd4bd8427a2672bc72dea9bc4068f4e9b07554d0d12d009839.jpg",
+    "bytes": 69253,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-17T22:15:04.493Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/09/starliner.jpg?w=1536": {
+    "path": "/archive/eef17959088c9d276d01c57d484f5382bc381079ed987e6bb879be6cefa8c2e7.jpg",
+    "bytes": 338780,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-17T22:15:04.545Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/3d/resources/printable/apollo-17-lunar-geology-tools/preview.jpg?fit=clip&h=800&w=1187": {
+    "path": "/archive/911b6c1511388c2850c88cd0ab0d3655048cd0849aeeb6d4de991007c33ffa7b.jpg",
+    "bytes": 304416,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-17T22:15:04.575Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?fit=clip&h=1024&w=1024": {
+    "path": "/archive/fb3e68cd54626527f5b94bc4696dc78090701f93a142a6adb2ae84878b966d9d.jpg",
+    "bytes": 251591,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-17T22:15:04.588Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg?w=2048": {
+    "path": "/archive/c81799e5d0a865d857d2aa4e5565552483f5861290cf6de49d70c8c7b5fe6a9a.jpg",
+    "bytes": 682780,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-17T22:15:04.606Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/09/starliner.jpg?w=2048": {
+    "path": "/archive/f56f5d0576866e350ecdb1f8f03b8953d39ccf9ce903a5c1c1018a764163d05d.jpg",
+    "bytes": 536358,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-17T22:15:04.623Z"
+  },
+  "https://i0.wp.com/spacenews.com/wp-content/uploads/2025/04/spirit-electronics-square.png?fit=1024%2C1024&ssl=1": {
+    "path": "/archive/c271d10e5c4e738754e3e929a51cdbf65bd2c62819c59302d96746c3d7ec821a.png",
+    "bytes": 35535,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-17T22:15:04.639Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/astro/organization-and-staff/Steve_Howell_Kepler.jpg?fit=clip&h=1280&w=989": {
+    "path": "/archive/5bd64e110edebfc24856547e37b00185c08cafb4e7d67e5e363ea8961d3ab7d4.jpg",
+    "bytes": 155258,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-17T22:15:04.743Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/08/architecture-illustrations-lunar-objectives-triptych.png?w=1536": {
+    "path": "/archive/2e4f8c135ecd3d01e430e22ee54be5fb07a07095fbc1411f52a7c462282ff84f.png",
+    "bytes": 677475,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-17T22:15:04.748Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/erik-gustafson.jpg?w=768": {
+    "path": "/archive/35b6180566da5f827b8ec918b048206e5c714620b4d8cfe9eae59c7b2fa4161d.jpg",
+    "bytes": 60482,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-17T22:15:04.943Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/seydou-mbaye.png?w=768": {
+    "path": "/archive/39918418f080cd1ef2ffb4d96e66a088cd70aab2ab8755d14cc11e4664b4d6f9.png",
+    "bytes": 205711,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-17T22:15:05.168Z"
   }
 }
