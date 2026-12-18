@@ -4804,5 +4804,149 @@
     "bytes": 251591,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-18T12:59:16.983Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg?w=2048": {
+    "path": "/archive/98c46a023d5cbb9dbe86688260d1cfd78dae9d9566cd35457cc3729951c40d7b.jpg",
+    "bytes": 526640,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T22:10:30.612Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048": {
+    "path": "/archive/80ad9d2f6e392063f8529cc889014769f1466fe9a89dd3f9bccc3ce22a635edb.jpg",
+    "bytes": 568214,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T22:10:30.614Z"
+  },
+  "https://images-assets.nasa.gov/image/iss075e0245735/iss075e0245735~large.jpg?w=1920": {
+    "path": "/archive/150ac0575b82d4c91c3555abd896428bcea36361839396c00783439f8b29ce5a.jpg",
+    "bytes": 184167,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T22:10:30.779Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg?w=2048": {
+    "path": "/archive/3912f539d5b3d53ffac8d6f9f827cd4679c772ce71347236aefe60d781b46b07.jpg",
+    "bytes": 654650,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T22:10:30.787Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/katelyn-griffith-headshot.jpg?w=768": {
+    "path": "/archive/888fd18ec289a872e8e34389632d762b2f13dad152a0beab716a52a1362775f4.jpg",
+    "bytes": 189915,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T22:10:30.848Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/gianni-mossi-rotated.jpg?w=768": {
+    "path": "/archive/47ac9b831667996ef7c4f5c5faddb526d4e9514bd03b487c00ca4a755047c06d.jpg",
+    "bytes": 63243,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T22:10:30.886Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/zoe-gonzalez-izquierdo.jpg?w=768": {
+    "path": "/archive/3fd5a3b72d02329c261ff1e47ea17598851a10273cdc60e241186677efd2024e.jpg",
+    "bytes": 80133,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T22:10:30.918Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png?w=2048": {
+    "path": "/archive/9945354ba1981a360effe4d34d09e4cb1c17d68d00743ddd6fcdb4f95cce5f5e.png",
+    "bytes": 461086,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-18T22:10:30.925Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png?w=1370": {
+    "path": "/archive/8b2e32b01d4e7b29fc877f8a9da849a0af05098fefa448faf4368442f6c7aaf3.png",
+    "bytes": 263564,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-18T22:10:30.934Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png?w=820": {
+    "path": "/archive/a7f654ef82f9f715c40a8a5abd3f209cfc994f2c46a7093f448649ea79bc6567.png",
+    "bytes": 136561,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-18T22:10:30.938Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-zha-1.png?w=1898": {
+    "path": "/archive/abc8e8d83aa63b7fd01c07c55e5deb686e6a991849e32e3d09bd9b643a255be2.png",
+    "bytes": 516029,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-18T22:10:30.947Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-yim.png?w=1317": {
+    "path": "/archive/8ad23173b27be9176394f4c59c3c8e3a016a1a960d508207efd54d433ee04862.png",
+    "bytes": 319028,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-18T22:10:30.952Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-sprenger.png?w=991": {
+    "path": "/archive/b0ce7b07e33e87ebfd19d3d29af13bf5a6e94cfde291f698757a6b2c95baf19e.png",
+    "bytes": 223487,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-18T22:10:30.957Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-spacek.png?w=1324": {
+    "path": "/archive/b9a7374ee83eb6449f8352edf41aeb53e22efb3030bc64de78bed890afe6a466.png",
+    "bytes": 466737,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-18T22:10:30.964Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase2-mather.jpg?w=1014": {
+    "path": "/archive/dd9c0253db55290a8b269f4896bd0f58e86f0619212448ae0ad010e641538246.jpg",
+    "bytes": 82511,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T22:10:30.968Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/niac-phase-2-labine.png?w=1114": {
+    "path": "/archive/96f67e2cc797366dd15cf4468922d3451252e04bb2b92e25b048d6c0624c08d5.png",
+    "bytes": 214074,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-18T22:10:30.973Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase2-hinshaw.png?w=1229": {
+    "path": "/archive/bdd391dc674db94d848dc78de13f25e76442a7a805d3aeebaf030e657631c4de.png",
+    "bytes": 183636,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-18T22:10:30.977Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/eve-niac-2026-ph2.png?w=1056": {
+    "path": "/archive/3a6abc7e32edea50af953eeb4a2825ef20c3738446304df3409e74b6197f559e.png",
+    "bytes": 479667,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-18T22:10:30.984Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carpenter.png?w=1186": {
+    "path": "/archive/1b8caceedb3cfe5be745f3c0a3a8386544d471af48deb2bab7b78df69f9fe35b.png",
+    "bytes": 442761,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-18T22:10:30.991Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/ep449-artemis-geology-training-thumbnail.png?w=300": {
+    "path": "/archive/047302dc58d72fc3c407cfccba948a64e4a36596a79ab6f4d8648182eec1d9d6.png",
+    "bytes": 65404,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-18T22:10:30.996Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6.jpg?w=1280": {
+    "path": "/archive/ee81aa351b2afc7a46891e498ab0bf3569c5244a2b9ec44638067ced73100c58.jpg",
+    "bytes": 136080,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T22:10:31.026Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/lucas-braydwood.jpg?w=768": {
+    "path": "/archive/d5e2a08ef319785f958d9f5948359a9193a739b6a054af242f6da4471f80a2e6.jpg",
+    "bytes": 65199,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T22:10:31.089Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a060000/a060000/a060002/EIC_WaterResources_Image_preview.png?w=150": {
+    "path": "/archive/d8b8d265117dffd9a90a12457dadcf1d5bcec3764026bfb4ec3ef724322c0402.png",
+    "bytes": 35942,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-18T22:10:31.241Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=2048": {
+    "path": "/archive/9e57ebefc58e69a4fb9a1081b49f5dbc396c8c78ca67ee04e463e027611fc3f2.jpg",
+    "bytes": 305112,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T22:10:31.438Z"
   }
 }
