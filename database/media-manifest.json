@@ -4780,5 +4780,29 @@
     "bytes": 506961,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-18T05:36:03.396Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg?w=1280": {
+    "path": "/archive/54d7308041d5c7c0034ae50a5be126ca21ea1573e1749b2032bf83052ccf1d22.jpg",
+    "bytes": 276381,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T12:59:16.846Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=2048": {
+    "path": "/archive/ab11f6793c0c2aff7eaf76bd0b6d127c5e80b84ad22d68340765e553411a30a8.jpg",
+    "bytes": 129893,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T12:59:16.898Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=2000": {
+    "path": "/archive/a4136c304e6ed4a773e0c577b4930f37554f2f67d5e8b704d5c77221ea2684e6.jpg",
+    "bytes": 130739,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T12:59:16.963Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024": {
+    "path": "/archive/fb3e68cd54626527f5b94bc4696dc78090701f93a142a6adb2ae84878b966d9d.jpg",
+    "bytes": 251591,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T12:59:16.983Z"
   }
 }
