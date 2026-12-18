@@ -4744,5 +4744,41 @@
     "bytes": 205711,
     "contentType": "image/png",
     "archivedAt": "2026-12-17T22:15:05.168Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg?w=1936": {
+    "path": "/archive/430a798b7460f92192b3b8a0bfe116f5c7145e06215b3ff4c9feeba781561c03.jpg",
+    "bytes": 413216,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T05:36:03.052Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?fit=clip&h=1800&w=2048": {
+    "path": "/archive/ab11f6793c0c2aff7eaf76bd0b6d127c5e80b84ad22d68340765e553411a30a8.jpg",
+    "bytes": 129893,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T05:36:03.173Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/learn/teams/2026/FINAL_SG_logo.jpg?fit=clip&h=723&w=2048": {
+    "path": "/archive/98dd82a331424d42be1db5dd023f1fda4567b3ddffc0a04e0e5cdd2487c2309d.jpg",
+    "bytes": 89525,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T05:36:03.198Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?fit=clip&h=1998&w=2000": {
+    "path": "/archive/bca1f7347d3d3cd044dc62ce26ef2de35aa5e40dd8aa11789e8f5757c8bc277a.jpg",
+    "bytes": 130913,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T05:36:03.225Z"
+  },
+  "https://images-assets.nasa.gov/image/iss075e0302064/iss075e0302064~large.jpg?w=1920": {
+    "path": "/archive/4ed15752c7f5b4eb81da4f6d6fd658051fbcf23f1cae6230d4153418afb9a857.jpg",
+    "bytes": 257260,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T05:36:03.266Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg?fit=clip&h=2048&w=2048": {
+    "path": "/archive/193127f10e1c1b877d25b6814b609203a2e9004ed4578bb13f13208f3ccb53ba.jpg",
+    "bytes": 506961,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-18T05:36:03.396Z"
   }
 }
