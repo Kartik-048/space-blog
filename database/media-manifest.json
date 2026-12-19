@@ -4972,5 +4972,23 @@
     "bytes": 739987,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-19T05:27:02.149Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg?w=1365": {
+    "path": "/archive/d91feb9ee9cefb7202e798b9098690361e3b04f7e73419646e0097066ff638fc.jpg",
+    "bytes": 315021,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-19T12:28:28.391Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg?w=2048": {
+    "path": "/archive/1d0a260b8bf876aa058328a13d1f6db557c29333feb99d285f0af56a14bc355b.jpg",
+    "bytes": 265409,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-19T12:28:28.393Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=4397": {
+    "path": "/archive/840bfda528ebea8e1a4bb14ef41b7c0f382de0ff77f30b400fd1a39305f303b9.jpg",
+    "bytes": 739987,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-19T12:28:28.475Z"
   }
 }
