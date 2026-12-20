@@ -4990,5 +4990,11 @@
     "bytes": 739987,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-19T12:28:28.475Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?fit=clip&h=2048&w=2048": {
+    "path": "/archive/dbc2540720341d679ef329901fae3eaef0681b43d28e0eb6ea8c52ffec516caa.jpg",
+    "bytes": 222447,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-20T05:17:12.054Z"
   }
 }
