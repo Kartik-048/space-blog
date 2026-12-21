@@ -5008,5 +5008,35 @@
     "bytes": 234527,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-21T05:52:38.547Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2023/05/iss-12-21-26.png?w=1280": {
+    "path": "/archive/38b56276587c0a9596345c99f5655ddbbb03c6dd97422f0c10223e03a2c094ca.png",
+    "bytes": 228033,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-21T15:42:38.587Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2024/05/iss071e052067.jpg?w=2048": {
+    "path": "/archive/1cbd3db2d4cbcbe8323d4cd0ff31adcdad8c451003e1a4da993e56001ab32fb9.jpg",
+    "bytes": 375848,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-21T15:42:38.593Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1536": {
+    "path": "/archive/60b96aca2f02eed75e0a36c04031578c1776cbe0bf7f0ae44572605fd425f27a.jpg",
+    "bytes": 176761,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-21T15:42:38.675Z"
+  },
+  "https://images-assets.nasa.gov/image/jsc2026e040446/jsc2026e040446~large.jpg?w=1920": {
+    "path": "/archive/5643b0a277c050e98c250365217ee1aacbf4bbae41d860b88a5eac816f7bb568.jpg",
+    "bytes": 261823,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-21T15:42:38.810Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/hrk01034.jpg?w=2048": {
+    "path": "/archive/d157bbcebdc346cca91eaeb1883564546be88874feb114572f048ed7faa0427b.jpg",
+    "bytes": 318331,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-21T15:42:40.255Z"
   }
 }
