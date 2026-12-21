@@ -5002,5 +5002,11 @@
     "bytes": 500415,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-20T12:34:45.353Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048": {
+    "path": "/archive/7bdfe419e4e2b6730296e2eba07ab9e3a9c60e71d1660087462bd0690467956e.jpg",
+    "bytes": 234527,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-21T05:52:38.547Z"
   }
 }
