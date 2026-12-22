@@ -5104,5 +5104,71 @@
     "bytes": 269442,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-22T14:18:27.657Z"
+  },
+  "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?crop=faces%2Cfocalpoint&fit=clip&h=1280&w=1920": {
+    "path": "/archive/07c0f5544075a7ac97116275a86e46ec2fae4572eac7ed13050faf3bb755c3c4.jpg",
+    "bytes": 274663,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-22T23:18:09.327Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/05/firesense-alabama-04232026-loiacono-6366.jpg?w=1024": {
+    "path": "/archive/4f1df6aec9e0fbe7e346e702445f6e9ed723ceb4a986f96b6cde38feaf9b3ebd.jpg",
+    "bytes": 203862,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-22T23:18:09.337Z"
+  },
+  "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?crop=faces%2Cfocalpoint&fit=clip&h=1280&w=1920": {
+    "path": "/archive/084998209b4e1bb3f3ab7481df5bc02d373a7ed9ef52e2467430ba5bff221ee4.jpg",
+    "bytes": 415969,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-22T23:18:09.338Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20260828-admin-0036large.jpg?w=1920": {
+    "path": "/archive/bbd64f96b355df8d45b9d204d8e3d82def68c5146d1d73a6799a2263733630a7.jpg",
+    "bytes": 387721,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-22T23:18:09.353Z"
+  },
+  "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/1797588719488.jpg?fit=1024%2C575&ssl=1": {
+    "path": "/archive/16ebf0a3668262e6a0e5ef02969036b6d0f6d816fd0059a71b22a022962a1282.jpg",
+    "bytes": 111932,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-22T23:18:09.418Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/web-images/1-main-image.jpg?fit=clip&h=1368&w=2048": {
+    "path": "/archive/7962323cf59b005ad8ae5575c2a657a286eb7462bbd8d7e85e287656521e3a37.jpg",
+    "bytes": 84520,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-22T23:18:09.528Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg?w=2048": {
+    "path": "/archive/07e158dd0dd162f666bc6243b7a9dc693ba91a8a8e5899d78362dacb395ff831.jpg",
+    "bytes": 1037580,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-22T23:18:09.558Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/voyager/images/1_Voyager_artist_concept.jpg?fit=clip&h=2048&w=2048": {
+    "path": "/archive/c6e0da2164e8fac49f3c1c99ef06ab32a648add3c816f1e275e976c3151efee3.jpg",
+    "bytes": 342584,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-22T23:18:09.559Z"
+  },
+  "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/sparkwing-airbus-logo-square.png?fit=330%2C330&ssl=1": {
+    "path": "/archive/8564c5b42cd9c81a8850ce6b963097a1c81b8e3e3460641b3cd1a18d254c2d18.png",
+    "bytes": 7375,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-22T23:18:09.568Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/anupa-bajwa.jpg?w=640": {
+    "path": "/archive/f69be818486d215204da73f3ed71c32888360859dbf35bce7d67446c5ea64b16.jpg",
+    "bytes": 36200,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-22T23:18:09.792Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/nikunj-oza.jpg?w=400": {
+    "path": "/archive/5aa2dd0eb87f41d9f93b9183b9d30cfe0469b97e8197b8752910ded9e04cdd17.jpg",
+    "bytes": 27565,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-22T23:18:09.800Z"
   }
 }
