@@ -5038,5 +5038,65 @@
     "bytes": 318331,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-21T15:42:40.255Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg?w=2048": {
+    "path": "/archive/250c3eda9bfda132a5526037a68f27f95a29aab296b95cfe5cc95da4045fe17d.jpg",
+    "bytes": 441005,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-22T00:48:18.415Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg?w=1024": {
+    "path": "/archive/db07e71c98704c3becf263cbd3174c3a91e37e28ac6b15546db1d2de3c301ff3.jpg",
+    "bytes": 158937,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-22T00:48:18.466Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228": {
+    "path": "/archive/cd11d4c4b84b7cb32ee76da9c4c0b611e27e91256de88d5ceeeac6fe75aca115.png",
+    "bytes": 56141,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-22T00:48:18.493Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg?w=2048": {
+    "path": "/archive/4531a6789ca28b012887622e7acd5126ddf080edf5ff95d56b6ee606abfa9ded.jpg",
+    "bytes": 446399,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-22T00:48:18.529Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024": {
+    "path": "/archive/7b86bfe9e649b2fc39b2b8510b26b3f8537c20d7660a7792f97397f9f3e10dca.jpg",
+    "bytes": 167729,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-22T00:48:18.572Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/earths-moon/lunar-science/gallery/Ohm-data-views-composite.jpg?fit=clip&h=1999&w=2048": {
+    "path": "/archive/0fb0313464ba17b9d7f0406d436d97a29318949f26a1c7ec146142a61e31cee5.jpg",
+    "bytes": 696224,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-22T00:48:18.846Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/earths-moon/lunar-science/gallery/Orientale-data-views-composite.jpg?fit=clip&h=1999&w=2048": {
+    "path": "/archive/37c959b882efb143ec184dc010c61330c645799408eafafa04fbb794625d213d.jpg",
+    "bytes": 681036,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-22T00:48:18.850Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg?w=2048": {
+    "path": "/archive/91b6db9deb0852c83c871d39e4aa30759a05a234a07c0ef09d9d2dc03e23d397.jpg",
+    "bytes": 284928,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-22T00:48:18.865Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/landsat/2026/12/AGU26-Poster-Hallway-photo.jpeg?fit=clip&h=2048&w=2048": {
+    "path": "/archive/bbd407a7594de147af1dccb8bdbbbafb61bae79f396f80867ab2b2255e3b9b3d.jpg",
+    "bytes": 519422,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-22T00:48:19.017Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/landsat/2026/12/Susitna-River-SideBySide.jpg?fit=clip&h=2048&w=2048": {
+    "path": "/archive/52df1ec6edf66574149fd5b8d4fc5bab855810be143825681b3703369bed2cba.jpg",
+    "bytes": 921826,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-22T00:48:19.081Z"
   }
 }
