@@ -5176,5 +5176,71 @@
     "bytes": 6780408,
     "contentType": "image/png",
     "archivedAt": "2026-12-23T06:14:59.024Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261223-ph-csh01-0014.jpg?w=2048": {
+    "path": "/archive/af769c6ef6ac2b369a40a7ad52d6b6a01caa35a53e68710344f7b021622b5d32.jpg",
+    "bytes": 719672,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-23T23:13:07.957Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?fit=clip&h=1024&w=1024": {
+    "path": "/archive/85f04fea8244655b90eae0bd3eaaed01ffba5674b01ac2a07401658b028be03d.jpg",
+    "bytes": 300814,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-23T23:13:08.016Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/private-sector-engagement/PSE_WebBanner.png?fit=clip&h=788&w=1400": {
+    "path": "/archive/a8586e589dab9614eb0c82fad50e28ac9594408988b272e36c5cd6c53f5fbc93.png",
+    "bytes": 609513,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-23T23:13:08.019Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048": {
+    "path": "/archive/56ac510d056261c8f47c18986d9e4e605b91d5f658c84e7c8d855763e32a3dfd.jpg",
+    "bytes": 538085,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-23T23:13:08.034Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/soma/SMD_AstroBkgdsm.png?fit=clip&h=400&w=1200": {
+    "path": "/archive/c42960ddc709ef1bbbb41d62cecc106027b391c6e8d87f34ceb680bf7d8e8a96.png",
+    "bytes": 979428,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-23T23:13:08.037Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638": {
+    "path": "/archive/aedd9c6b0e0ccb45f77559295db5923e1afecaefb995448f25ffaa2df21f7f39.jpg",
+    "bytes": 803162,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-23T23:13:08.055Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/andrew-latham.jpg?w=768": {
+    "path": "/archive/ed3f1c6b64fac948c3581d6ef6a4e4f127ceca656a137e57dbfb742b77e8cf56.jpg",
+    "bytes": 101634,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-23T23:13:08.093Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/loxsat-blog-image.jpg?w=2048": {
+    "path": "/archive/80ad9d2f6e392063f8529cc889014769f1466fe9a89dd3f9bccc3ce22a635edb.jpg",
+    "bytes": 568214,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-23T23:13:08.110Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg?w=960": {
+    "path": "/archive/3c966198c71c4086447937829ada6608d6ddcb4d4f344cebffc977bd32657e99.jpg",
+    "bytes": 245854,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-23T23:13:08.135Z"
+  },
+  "https://images-assets.nasa.gov/image/iss075e0311075/iss075e0311075~large.jpg?w=1920": {
+    "path": "/archive/e5e3522375b92c37f862d4d247d145296e2dc1c25ee3b8bd8cff687bec1af2f8.jpg",
+    "bytes": 392569,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-23T23:13:08.190Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/learn/teams/2026/Telescopes_4_All.png?fit=clip&h=800&w=1200": {
+    "path": "/archive/94042f789c6e75eaa878a98c7a3fe1f8bc5662c028d22e3b690375552667b0d7.png",
+    "bytes": 1762055,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-23T23:13:08.306Z"
   }
 }
