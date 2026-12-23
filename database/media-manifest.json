@@ -5170,5 +5170,11 @@
     "bytes": 27565,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-22T23:18:09.800Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=1500": {
+    "path": "/archive/e4369e5be8a525fccb0d1f9bf9b235b7b614043e119a38959e5aa443b15c8443.png",
+    "bytes": 6780408,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-23T06:14:59.024Z"
   }
 }
