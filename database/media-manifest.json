@@ -5242,5 +5242,17 @@
     "bytes": 1762055,
     "contentType": "image/png",
     "archivedAt": "2026-12-23T23:13:08.306Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024": {
+    "path": "/archive/85f04fea8244655b90eae0bd3eaaed01ffba5674b01ac2a07401658b028be03d.jpg",
+    "bytes": 300814,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-24T06:20:43.864Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864": {
+    "path": "/archive/fb23f6b615acd707367ec78d7eb73571a2113f3fa17cac34668f39999b279aac.jpg",
+    "bytes": 142059,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-24T06:20:44.100Z"
   }
 }
