@@ -5254,5 +5254,29 @@
     "bytes": 142059,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-24T06:20:44.100Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048": {
+    "path": "/archive/68ffd1ecbc3a8ac15a6d550510c100d16a6cbadf46c2996f85125d5f2d0e6600.jpg",
+    "bytes": 210542,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-24T18:55:36.095Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/10/preview-menon-kutryk-102926b.jpg?w=1100": {
+    "path": "/archive/d20058050262c8871e6484b241ccd1004f6af9adf7e108d5903f14b1a4c34419.jpg",
+    "bytes": 117973,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-24T18:55:36.101Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/10/preview-menon-kutryk-102926c.jpg?w=1100": {
+    "path": "/archive/7bf3d0a74f654f9d2d08619309eb6fa788173345657e859df8e32abd10273462.jpg",
+    "bytes": 157940,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-24T18:55:36.120Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/snr_g1562_57_original.png?w=2048": {
+    "path": "/archive/f4382dd21d726866c0c82cb38f35fdc9087467c44b625bee6964aa8f70c660a9.png",
+    "bytes": 7297926,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-24T18:55:36.600Z"
   }
 }
