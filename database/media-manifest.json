@@ -5278,5 +5278,17 @@
     "bytes": 7297926,
     "contentType": "image/png",
     "archivedAt": "2026-12-24T18:55:36.600Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-102-122426.jpg?w=1600": {
+    "path": "/archive/fefb710373e3772eec77381b7890f9f06f08f7a9970f8be82d72361a3c1eb629.jpg",
+    "bytes": 268957,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-25T06:22:06.550Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864": {
+    "path": "/archive/fd6e3a941cd146bca683ae3f5cac0d6143a4a830499b50bb2be37cfa70dbac9d.jpg",
+    "bytes": 100859,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-25T06:22:06.727Z"
   }
 }
