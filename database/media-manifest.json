@@ -5290,5 +5290,11 @@
     "bytes": 100859,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-25T06:22:06.727Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920": {
+    "path": "/archive/20416feac1ab19c8972adb21602d436147d6238ee5a37b478fb1f5483889d93b.jpg",
+    "bytes": 310086,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-26T06:10:03.219Z"
   }
 }
