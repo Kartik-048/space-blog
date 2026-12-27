@@ -5296,5 +5296,17 @@
     "bytes": 310086,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-26T06:10:03.219Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/10/preview-menon-kutryk-102926b-1.jpg?w=1100": {
+    "path": "/archive/d20058050262c8871e6484b241ccd1004f6af9adf7e108d5903f14b1a4c34419.jpg",
+    "bytes": 117973,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-27T05:58:29.038Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880": {
+    "path": "/archive/7d240a0699433af3f57f9da84cab1a8d6ab7d549d77067f149e88f77c4b86ae2.jpg",
+    "bytes": 1465124,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-27T05:58:29.440Z"
   }
 }
