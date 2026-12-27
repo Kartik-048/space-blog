@@ -5308,5 +5308,17 @@
     "bytes": 1465124,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-27T05:58:29.440Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/10/preview-menon-kutryk-102926a.jpg?w=1100": {
+    "path": "/archive/62a1d39d361c5e43db74448f037d524d0da0d4772e9dff89892338e8dcad545b.jpg",
+    "bytes": 97202,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-27T13:34:06.289Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/blog-kutryk-useva-102-122726c.jpg?w=1200": {
+    "path": "/archive/8b9d2b596b155c82b0c87986ef150e15ef44c604be5418ea3162794cb3e2ec50.jpg",
+    "bytes": 199489,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-27T13:34:06.313Z"
   }
 }
