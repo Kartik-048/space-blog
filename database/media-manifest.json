@@ -5338,5 +5338,35 @@
     "bytes": 628872,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-28T06:55:30.691Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048": {
+    "path": "/archive/751277431bddebca78638c8a31d2677af9ee0818223318fcb937f9c85623f721.jpg",
+    "bytes": 280378,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-28T22:40:25.507Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016": {
+    "path": "/archive/ccc03fc2b07733ef403bb11c04f4b8afc872ff01d2536598b5b8f66e929e4881.jpg",
+    "bytes": 524926,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-28T22:40:25.604Z"
+  },
+  "https://images-assets.nasa.gov/image/KSC-20261228-PH-RCR01_0093/KSC-20261228-PH-RCR01_0093~large.jpg?w=1920": {
+    "path": "/archive/daa0c4cd8caa4031395ca20589b1636fac8a49ade0f288a4878e034c95d5bab2.jpg",
+    "bytes": 218272,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-28T22:40:25.748Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/learn/teams/2026/Tiny_Scientists_Big_Universe.png?fit=clip&h=1589&w=2048": {
+    "path": "/archive/82b69c70682d2521c29b7c4b6f6efa2b86ea5677ea8f3bab967b2990f0383130.png",
+    "bytes": 5976811,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-28T22:40:26.229Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/image%20(9).png?w=1800": {
+    "path": "/archive/8ae739fe1e102365aa1853ee14411182329fae861568b4b918af4fcfabbc1590.png",
+    "bytes": 4400135,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-28T22:40:26.308Z"
   }
 }
