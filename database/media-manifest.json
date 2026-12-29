@@ -5386,5 +5386,47 @@
     "bytes": 380683,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-29T07:22:28.373Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048": {
+    "path": "/archive/ac96c05999c611d7f2b506a6b818c73f246ddab115f3a091d2eca55ffacb3b52.jpg",
+    "bytes": 330459,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-29T20:07:49.886Z"
+  },
+  "https://images-assets.nasa.gov/image/iss075e0330129/iss075e0330129~large.jpg?w=1920": {
+    "path": "/archive/8799a97f3e3d824f9b597b74236e1f38285c08bea2e9509b759b5af744996b52.jpg",
+    "bytes": 178209,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-29T20:07:49.963Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/skyfall/SkyFall%20Heat%20Sheild%20C-PICA%20NASA%20Ames.jpg?fit=clip&h=853&w=1280": {
+    "path": "/archive/39b6ae9f3f3f3753fe83987f23b50f6354320327f5c3c5f586e17bcde16216e4.jpg",
+    "bytes": 180638,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-29T20:07:49.996Z"
+  },
+  "https://images-assets.nasa.gov/image/iss075e0330117/iss075e0330117~large.jpg?w=1920": {
+    "path": "/archive/a408e0424c983fb76737c5902c5e38972f84c90a39821ee6df057b541ff343a0.jpg",
+    "bytes": 278726,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-29T20:07:50.006Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/soma/stp-dynamic/STP%20Program%20Web%20Banner_730x300.jpg?fit=clip&h=300&w=730": {
+    "path": "/archive/3e78bcaaf6fb5df208584a4f910c5c902575464d8ce98c1ce8fcccade9fb0cfe.jpg",
+    "bytes": 35887,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-29T20:07:50.048Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/soma/nf/4_dragonfly.jpg?fit=clip&h=585&w=750": {
+    "path": "/archive/bfb6230523d4be4dfdac2fb8cc32b31f9f860c6b0703a6b97007da00d1b108e8.jpg",
+    "bytes": 35612,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-29T20:07:50.108Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/soma/nf4/osiris-rex-2.jpg?fit=clip&h=720&w=1920": {
+    "path": "/archive/c3dc34e102553c9d7dd3c83d1dcdccfea002decfd99f3fa133b738fbb0baba69.jpg",
+    "bytes": 117177,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-29T20:07:50.357Z"
   }
 }
