@@ -5428,5 +5428,47 @@
     "bytes": 117177,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-29T20:07:50.357Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2021/05/acd20-0069-038.jpg?w=2048": {
+    "path": "/archive/f54bafb0b480f81b9f983c4d18157f9a31163235cc0a2578bfbd0b4e6de480f6.jpg",
+    "bytes": 756936,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-30T06:46:47.281Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/pc012742.jpg?w=1211": {
+    "path": "/archive/d903f775be3a909d077bcb8a73a5dd300ba42b92fc9e2824688e26311ae6294c.jpg",
+    "bytes": 178653,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-30T06:46:47.326Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp?w=1920": {
+    "path": "/archive/f62b5f18310b1bd70ee23329e67864061e50a018d9237451b77706ed7ccfa47e.jpg",
+    "bytes": 50206,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-30T06:46:47.334Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2024/06/blog_iss071e171074.jpg?w=900": {
+    "path": "/archive/afa318f60d048e1c0de080492202139ce7d17257204f404589a01b4e976bb9db.jpg",
+    "bytes": 35183,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-30T06:46:47.342Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=2048": {
+    "path": "/archive/e394552a53edd9b01298b6ab0f95962907d215cc8c5693b2711e98ac87e22202.jpg",
+    "bytes": 439109,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-30T06:46:47.480Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=1440": {
+    "path": "/archive/e745574d882e1797f687f21225b213c271bf0d258bdbdc99c79bd05d89928ae0.jpg",
+    "bytes": 368846,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-30T06:46:47.502Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/soma/2023approbe/Astroprobe2023.jpg?fit=clip&h=2048&w=2048": {
+    "path": "/archive/d776ade7f52f929d284679505225ffa8c9e3949d9bc58200f70017231148e974.jpg",
+    "bytes": 792048,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-30T06:46:47.530Z"
   }
 }
