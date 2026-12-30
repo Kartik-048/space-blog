@@ -5470,5 +5470,41 @@
     "bytes": 792048,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-30T06:46:47.530Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490": {
+    "path": "/archive/5b60f80e6c2e1d9dc0ffc85753e777a3d8213c2143c3710633262e87caa8e28e.png",
+    "bytes": 38891,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-30T23:50:17.717Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg?w=2048": {
+    "path": "/archive/cb7fb3b267399f9248cd4b33988b9ea7aea4eba2b5bde9417135c42662b5ad4f.jpg",
+    "bytes": 537228,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-30T23:50:17.747Z"
+  },
+  "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?crop=faces%2Cfocalpoint&fit=clip&h=1280&w=1920": {
+    "path": "/archive/656c2a6414b9a9969f4c89f4809ca2451be4822c4d92913d5593add3d2950cb4.jpg",
+    "bytes": 176196,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-30T23:50:17.754Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg?w=2048": {
+    "path": "/archive/08f056333c7b87e9c1993e0bd9cd71822f0ef7a1784806cae8f378f00a30610c.jpg",
+    "bytes": 992335,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-30T23:50:17.814Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2024/09/image-76c031.jpeg?w=2048": {
+    "path": "/archive/47cffefd6fb18a5e65bd852a3ef6d1c5446e90d79a38f7f2d501b54ff52fdb0a.jpg",
+    "bytes": 550330,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-30T23:50:19.353Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/advanced-controls-evolvable-systems-actlab.png?w=2034": {
+    "path": "/archive/ae7b5414e1a9aea036cb611563c720314ae4177b16ed4b14d3f18b583c5539ca.png",
+    "bytes": 829013,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-30T23:50:21.146Z"
   }
 }
