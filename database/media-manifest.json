@@ -5506,5 +5506,65 @@
     "bytes": 829013,
     "contentType": "image/png",
     "archivedAt": "2026-12-30T23:50:21.146Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2023/03/main-lunar-outpost.jpeg?w=1041": {
+    "path": "/archive/b834fdf7514cc78f3c69ea39489c87d589b413f6508d1d6593ea15868528e17b.jpg",
+    "bytes": 72513,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-31T06:44:20.361Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg?w=1440": {
+    "path": "/archive/5a764cb27fb37ee19e6624867ab96de799797e5275e88f015f8ae1ed6911bb44.jpg",
+    "bytes": 626670,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-31T06:44:20.561Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/07/capstone2-1.jpg?w=2048": {
+    "path": "/archive/7437a1756276dd4d458aac506394d636a05e9b4fe33e00c5af694ecd9742adfe.jpg",
+    "bytes": 261872,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-31T06:44:20.569Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000": {
+    "path": "/archive/962a98ddcdbc3d043709b3ef1d0614315ab884ba943de5c337b7c86d010fec2e.jpg",
+    "bytes": 576800,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-31T06:44:20.654Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2023/03/112030main_image_feature_299_ys_full.jpg?w=1041": {
+    "path": "/archive/c0978841e9360186d4f53702457bb336d21dba4741b42cd4e3649eacd81e3f93.jpg",
+    "bytes": 355862,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-31T06:44:20.675Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2023/02/acd23-0077-003orig.jpg?w=2048": {
+    "path": "/archive/df23dbc0841780cb758db6d4c3abc60955165f37a6396eb47ad711a9b254d40a.jpg",
+    "bytes": 53081,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-31T06:44:20.683Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2025/03/starling-1-5-overhead-sunrise-v05.jpg?w=2048": {
+    "path": "/archive/b8e0bd1c3ee84ae74561e4bbf3e35aa710fb6fac8616a269cc9db567b1377611.jpg",
+    "bytes": 211887,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-31T06:44:20.693Z"
+  },
+  "https://images-assets.nasa.gov/image/art001e002188/art001e002188~large.jpg?w=1920": {
+    "path": "/archive/0963039b36efae7b62fd5fbcfcc3e95b524323c012e35b3477813b159a9a4223.jpg",
+    "bytes": 141851,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-31T06:44:20.790Z"
+  },
+  "https://images-assets.nasa.gov/image/art001e002164/art001e002164~large.jpg?w=1920": {
+    "path": "/archive/1a93bad1c37f389addb40e2cd7bd9d1849b5deff4b770a9350bc9e8901d1ea68.jpg",
+    "bytes": 400035,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-31T06:44:20.810Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/disstrack-2.jpg?w=2048": {
+    "path": "/archive/97d488ed0c9a26b3f84fef626ebe957701cc0c3b7307ddbdaabdac1a1d603f7a.jpg",
+    "bytes": 1041303,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-31T06:44:21.444Z"
   }
 }
