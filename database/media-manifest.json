@@ -5566,5 +5566,29 @@
     "bytes": 1041303,
     "contentType": "image/jpeg",
     "archivedAt": "2026-12-31T06:44:21.444Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-defense/brent-barbee%20copy.jpg?fit=clip&h=571&w=400": {
+    "path": "/archive/065d9404194d634e14dd9b30b8fd2f16afca3b94aa93132bd7b7f41cd4325d68.jpg",
+    "bytes": 42681,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-31T20:00:15.876Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/learn/teams/2026/ARK.jpg?fit=clip&h=540&w=720": {
+    "path": "/archive/e1dccbaf576a3bdaeb71bd8e54c58c6af8bfe1b43029f252d20887df6a6d3fab.jpg",
+    "bytes": 59521,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-31T20:00:15.881Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireball_New%20Mexico_20200103_Mike%20Lewinski%20via%20Flickr_CC%20BY.jpg?w=2048": {
+    "path": "/archive/82d347418202d317b14c1ad03ffc5091a79304701c04c3635d1fc8dab4f6f8f5.jpg",
+    "bytes": 345686,
+    "contentType": "image/jpeg",
+    "archivedAt": "2026-12-31T20:00:16.016Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2023/12/nasainsigniargb150px.png?w=150": {
+    "path": "/archive/862732f12e7d565302d5c388c9c4ae143fd274267c8d7ff7a77ace02ee1c8923.png",
+    "bytes": 7672,
+    "contentType": "image/png",
+    "archivedAt": "2026-12-31T20:00:16.351Z"
   }
 }
