@@ -5590,5 +5590,29 @@
     "bytes": 7672,
     "contentType": "image/png",
     "archivedAt": "2026-12-31T20:00:16.351Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306.jpg?w=1440": {
+    "path": "/archive/89eb9c00cc6d8525c544fe538559d54f6989152bad70fca315d5342e5f0fcb97.jpg",
+    "bytes": 141613,
+    "contentType": "image/jpeg",
+    "archivedAt": "2027-01-01T07:10:52.856Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/2027wts-header.png?w=1920": {
+    "path": "/archive/b0391cce966314ae5bb693cac449bf2c5d6f8895ec8ce3c544ebeaa9046b6abc.png",
+    "bytes": 970447,
+    "contentType": "image/png",
+    "archivedAt": "2027-01-01T07:10:52.862Z"
+  },
+  "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg?w=1365": {
+    "path": "/archive/ad5071153b6f1ef7f431ed2281f7e6005cf3786134ac87caec5d9700aea48f52.jpg",
+    "bytes": 648959,
+    "contentType": "image/jpeg",
+    "archivedAt": "2027-01-01T07:10:52.874Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/atlas1.jpg?w=2900": {
+    "path": "/archive/37fa6041310eedd8661ddd324ff3ebf90996d8a47c6a3a3f7b074261aab43edc.jpg",
+    "bytes": 606587,
+    "contentType": "image/jpeg",
+    "archivedAt": "2027-01-01T07:10:53.402Z"
   }
 }
