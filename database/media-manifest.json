@@ -5614,5 +5614,11 @@
     "bytes": 606587,
     "contentType": "image/jpeg",
     "archivedAt": "2027-01-01T07:10:53.402Z"
+  },
+  "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg?w=4096": {
+    "path": "/archive/8e1c997704da5738c668cbbe4ae937be55b480ca736628f78e40e577cf80802d.jpg",
+    "bytes": 1274639,
+    "contentType": "image/jpeg",
+    "archivedAt": "2027-01-02T06:42:04.501Z"
   }
 }
